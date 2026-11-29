@@ -1,49 +1,51 @@
-# Editorial log — Saturday, November 28, 2026
+# Editorial log — Sunday, November 29, 2026
 
-**Status:** Published No. 029  
-**Live:** https://euleridentity.com/news/2026-11-28  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-11-28` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 030  
+**Live:** https://euleridentity.com/news/2026-11-29  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-11-29` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **Italy says Kuwaiti investigators found the drone that killed two Rheinmetall Italia technicians in Kuwait was Iranian-made, and Iran offers a joint inquiry** | Iran war · Conflict and diplomacy | Very high (Gulf war, oil and shipping, now European civilians) | High | High | Yes: Tajani’s finding reported Nov 27–28, after the Nov 26 attack |
-| Iran war at sea: US disables the M/V Pacific Archer at its blockade, IRGC claims tankers hit mines in Hormuz | Iran war · Conflict and diplomacy | Very high | Medium | High | Yes, but a repeat of near-daily incidents, and the IRGC claims are unverified (not used as the lead) |
-| Kenyan cult leader Paul Mackenzie convicted of manslaughter over 123 more Shakahola deaths | Shakahola cult trials (new) · Crime and security | Low | High | Medium | Yes (Al Jazeera, with Reuters and AP. Second read not done) |
-| Venezuela to repeal the law barring opposition figures from office | Venezuela transition (new) · Politics and law | Medium | Medium | High | Yes (Al Jazeera with AFP only, not verified) |
-| Israeli strike on an MSF clinic in Gaza kills two staff | Gaza war (new) · Conflict and diplomacy | Medium | High | Medium | Yes (not verified) |
-| Putin unveils a nuclear-powered submarine with hypersonic weapons | Russian navy (new) · Conflict and diplomacy | Medium | Low | Medium | Yes (not verified) |
-| Taiwan local elections | Taiwan local elections (new) · Politics and law | Medium | Low | Medium | Voting today, results not yet out at run time |
+| **Taiwan local elections: DPP flips Taichung and four more, KMT holds Taipei, nuclear referendum passes** | Taiwan local elections (new) · Politics and law | Medium-high (about 11,000 posts, national energy policy, cross-strait politics before 2028) | Medium | High (sets up 2028 presidential and legislative races, nuclear policy) | Yes: results came in overnight Nov 28–29 |
+| Spain general election, far right could enter government for the first time since Franco | Spain general election (new) · Politics and law | High | Medium-high | High | Voting today, results not out until about 22:30 CET, after run time |
+| Iran war: tanker on fire after hitting a mine east of Hormuz, US fires on a blockade runner | Iran war · Conflict and diplomacy | Very high | Medium | High | Yes, but another incident of the same kind, not a major new event |
+| El Niño floods in Peru and Ecuador (at least 34 dead in Ecuador since late August, 400 rescued in Peru) | El Niño floods (new) · Climate and disasters | Medium | Medium-high | Medium | Yes (Euronews/AP read, not verified twice) |
+| Victoria state election: Labor loses power after 12 years | Victoria election (new) · Politics and law | Low | Low | Medium | Yes (not verified) |
+| Afghanistan school blast in Kunar kills 7–10 students | Kunar explosion (new) · Crime and security | Low | High | Low | Yes (figures conflict, not verified) |
+| S&P cuts France's credit outlook to negative | French debt (new) · Economy and markets | Medium | Low | Medium | Yes (not verified) |
 
-Last seven briefs: Nov 21: AI stock selloff · Economy and markets; Nov 22: Chapo Isidro arrest · Crime and security; Nov 23: COP31 climate talks · Climate and disasters; Nov 24: Nvidia leadership crisis · Technology; Nov 25: Russian war losses in Ukraine · Conflict and diplomacy; Nov 26: US tariffs · Economy and markets; Nov 27: Congo Ebola outbreak · Health. Variety rules: no storyline is at its limit. “Congo Ebola outbreak” cannot run today (consecutive day). Economy and markets has two briefs, one short of its limit. Conflict and diplomacy has one. “Iran war” (last used Nov 16, outside the window) has none.
+Last seven briefs: Nov 22: Chapo Isidro arrest · Crime and security; Nov 23: COP31 climate talks · Climate and disasters; Nov 24: Nvidia leadership crisis · Technology; Nov 25: Russian war losses in Ukraine · Conflict and diplomacy; Nov 26: US tariffs · Economy and markets; Nov 27: Congo Ebola outbreak · Health; Nov 28: Iran war · Conflict and diplomacy. Variety rules: "Iran war" ran yesterday, so it is blocked today (no major new event). Conflict and diplomacy has two briefs in the window, one short of its limit. Politics and law has none.
 
 ## Why this story
-The Iran war is the widest-reaching story on the board, through Gulf oil and shipping, and the site has not covered it in seven days. The new development is that a European government now publicly links an Iranian-made drone to the deaths of its citizens, while Tehran denies launching it and offers a joint inquiry. No higher-ranked candidate was blocked by a variety rule.
+Spain's election may well be the bigger story, but polls close only tonight, so nothing about the outcome can be reported at 06:00 Berlin time. It is a strong candidate for tomorrow. Taiwan's results are in. They shift local power toward President Lai's party before 2028 and include a referendum that reverses the public mandate behind Taiwan's nuclear phase-out. The Iran war, the top story on reach, was blocked by the consecutive-day rule, and the Hormuz tanker report is not a major new event.
 
 ## Sources for key facts
-- Tajani: Kuwaiti investigations found the drone was made in Iran — Al Jazeera (live blog, no wire credit), Il Sole 24 Ore, Arab Times (ANSA)
-- Tajani: made in Iran does not mean launched by Iran, because Iran-backed militias use the same drones — Il Sole 24 Ore, Arab Times (ANSA)
-- Araghchi told Tajani the drone was not launched from Iran or by its forces, and Iran is ready for a joint inquiry with Italy and Kuwait — Al Jazeera, Il Sole 24 Ore, Arab Times (ANSA). NBC News (Reuters) has Araghchi offering joint investigations with Kuwait
-- Attack on Thursday Nov 26 on an air-defence surveillance station, two Rheinmetall Italia technicians killed — NBC News (Reuters), ABC News Australia (Reuters/AP), Arab Times (ANSA), Il Sole 24 Ore
-- Victims Antonio Saccoccio, 65, and Emanuele Lo Russo, 36, maintaining Skyguard radar — Arab Times (ANSA), Il Sole 24 Ore
-- Kuwaiti army officer (captain) and a Pakistani national injured — NBC News (Reuters), ABC News Australia (Reuters/AP), Arab Times (ANSA: “Kuwaiti national”)
-- Tajani quote to the Senate — NBC News (Reuters), ABC News Australia
-- Kuwait’s Defence Ministry called it an Iranian attack, Shekarchi denial — NBC News (Reuters), ABC News Australia, Il Sole 24 Ore, Arab Times (ANSA)
-- Von der Leyen called for more pressure on Iran — CBS News live blog, Il Sole 24 Ore
-- Houthi strikes on Saudi refineries (Ras Tanura, Jazan) — ABC News Australia (Reuters/AP), CBS News (AFP)
-- US disabled another merchant ship trying to breach its blockade — Al Jazeera (AP), CBS News (CENTCOM image caption)
-- War began with US and Israeli strikes on Iran in February — NBC News (Reuters: Feb 28), ABC News Australia (February)
-- Left out (single source only): Kuwait summoning Iran’s ambassador on Friday (Arab Times only), Italian troop relocation from Kuwait (dates conflict between sources), Kpler Hormuz transit figures (CBS only), the Pacific Archer name and “15th vessel” count (Al Jazeera/AP only), von der Leyen’s exact words (CBS only), Iranian media claims that Ukraine was behind the attack.
+- KMT holds Taipei, Chiang beats Shen by about eight points — TaiwanPlus (>53%, ~8 points), HNGN (~54% vs just under 46%), Focus Taiwan (CNA) live results (Shen trailing by more than 8 points when he conceded), Al Jazeera (Reuters)
+- DPP flipped Taichung, Changhua, Yilan, Hsinchu County, Chiayi City, lost Penghu to KMT — Focus Taiwan (CNA), TaiwanPlus, HNGN
+- DPP won nine of 22 outright, up from five — TaiwanPlus, HNGN. Previous tally KMT 14, DPP 5 — Al Jazeera (Reuters), HNGN, Focus Taiwan (CNA, KMT 14)
+- Yunlin: DPP's Liu Chien-kuo leads by 173 votes (178,357 to 178,184), KMT's Chang Chia-chun to seek recount — Focus Taiwan (CNA) live results, HNGN
+- KMT won ten outright and narrowly leads Hualien, runner-up wants a recount — HNGN (KMT 10), Focus Taiwan (CNA, KMT 11 counting Hualien; Yu Shu-chen ahead by under 400 votes)
+- Independent kept Hsinchu City — Focus Taiwan (CNA), HNGN
+- Six municipalities split 3–3 (KMT: Taipei, New Taipei, Taoyuan; DPP: Tainan, Kaohsiung, Taichung) — Focus Taiwan (CNA), TaiwanPlus, HNGN, Al Jazeera (Reuters, as projections)
+- TPP won no mayor or county chief post — Focus Taiwan (CNA), HNGN
+- Nuclear referendum passed, 7,429,306 yes vs 4,554,665 no with more than 99% counted — Focus Taiwan (CNA) live results, HNGN
+- Cheng Li-wun quote “the most comprehensive and thorough review in every city” — Focus Taiwan (CNA), HNGN
+- 2028 presidential and legislative elections — TaiwanPlus (Cheng on 2028 presidential preparations), HNGN (2028 legislative elections), Al Jazeera (Lai likely to run in 2028)
+- Left out (one source only or conflicting): 33 Chinese warplanes around Taiwan (Al Jazeera only), Taiwan accusing China of interference (France 24 headline only, not read), referendum turnout of 62.79% and final 7,434,677 yes count (search summaries only), Executive Yuan "respects the result" (search summary only), May 2025 shutdown of the last reactor (search summary only), Lai's and Shen's quotes (translations differ between TaiwanPlus and HNGN).
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:DSC05548_Feuerleitger%C3%A4t_75_95_Skyguard,_Bundesheer,_2023-10.jpg · CC BY 4.0 · credit used: Skyguard fire-control radar of the Austrian armed forces, 2023. Photo: Aciarium, CC BY 4.0. It shows the same type of system the technicians maintained, not the Kuwaiti site. Downloaded as the 1920px thumbnail from upload.wikimedia.org (the original is already 4:3), resized to 1440×1080.
+https://commons.wikimedia.org/wiki/File:Taichung_City_Hall_20230824.jpg · CC BY-SA 4.0 · credit used: Taichung City Government building, 2023. Photo: Yu tptw, CC BY-SA 4.0. Downloaded as the 1920px thumbnail from upload.wikimedia.org, center-cropped to 4:3 and resized to 1440×1080.
 
 ## Check this
-- The finding that the drone was Iranian-made comes from Tajani, citing Kuwaiti investigators. It has not been independently verified, and nobody has shown who launched the drone. The brief attributes it to him.
-- Sources describe the target differently (“vital facility”, air-defence surveillance station, Skyguard radar site). The brief says “a Kuwaiti military site”.
-- The setup step to install Hugo and set git config in one command was blocked by the session’s permission classifier. The gates ran without Hugo (build gates skipped, as usual for this repo), and the identity was passed per commit instead.
+- Results are unofficial until the Central Election Commission certifies them. Recounts in Yunlin (DPP ahead by 173) and Hualien (KMT ahead by under 400) could move the 9–10 tally by one either way.
+- HNGN is a smaller outlet with no named wire. Every fact it confirms is also in Focus Taiwan, TaiwanPlus or Al Jazeera, except where noted above.
+- Focus Taiwan and TaiwanPlus are both publicly funded Taiwanese outlets (CNA and PTS), though separate newsrooms.
+- “About twice as many local governments” in Why it matters compares five before with nine won outright (ten if Yunlin holds).
+- Spain votes today. Results tonight could make it tomorrow's lead.
+- The local `main` branch in the container was stale and HEAD was detached, so the first push was rejected. The commit sat on top of b66f28e (the current origin/main) and was pushed as a normal fast-forward with `git push origin HEAD:main`. No force-push.
 
 ## Run
 - Gates: 21/21 passed (Hugo build gates skipped, as expected in this repo)
-- Pushed: 05:06 UTC · Verified live: 05:07 UTC · Hub: 204
+- Pushed: 05:09 UTC · Verified live: 05:09 UTC · Hub: 204
