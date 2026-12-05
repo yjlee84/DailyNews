@@ -1,47 +1,45 @@
-# Editorial log — Friday, December 4, 2026
+# Editorial log — Saturday, December 5, 2026
 
-**Status:** Published No. 035  
-**Live:** https://euleridentity.com/news/2026-12-04  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-04` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 036  
+**Live:** https://euleridentity.com/news/2026-12-05  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-05` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **WMO: strongest El Niño since 1950, lasting to at least March 2027; 49 million more could face acute hunger** | Record El Niño (new) · Climate and disasters | Very high (global weather, food prices) | High | High (into 2027) | Yes: WMO update on Dec 3 |
-| Ethiopia’s parliament amends the constitution to make Abiy Ahmed president with six-year terms | Ethiopia constitutional change (new) · Politics and law | Medium (about 130 million people) | Medium-high | High | Yes: vote on Dec 3 |
-| Russian strike kills at least four at a Kyiv shopping centre; Germany summons Russia’s ambassador over embassy damage | Russian war losses in Ukraine · Conflict and diplomacy | Medium | High | High | Yes |
-| Houthi missile strike in southern Saudi Arabia kills four Syrian officers; first strike on central Riyadh | Yemen war · Conflict and diplomacy | Medium | High | High | Yes |
-| IRGC says another tanker hit a mine leaving Hormuz; Brent falls 2.5% to $92.94 on record US output | Iran war · Conflict and diplomacy | Very high | High | High | More of the same; no major new event |
-| NSA warns AI discoveries threaten encryption; tech firms urge rapid upgrades | Post-quantum encryption warning (new) · Technology | High | Medium | High | Yes (Dec 2–3) |
-| Nvidia CEO testifies to Senate over chips reaching China | Nvidia China chips scandal (new) · Technology | Medium | Medium | Medium | Yes |
+| **Bitcoin falls below $43,000 (about −14% in 24 hours) after NSA/CISA/ONCD warning that AI discoveries affect some encryption** | AI encryption warning (new) · Technology | Very high (encryption behind banking, messaging, government systems; crypto holders) | Medium-high | High (years of migration) | Yes: new Friday plunge; warning on Dec 2, two-year low Dec 3 |
+| US F-16 goes down near the Strait of Hormuz; pilot rescued; cause disputed, Iran claims a missile | Iran war · Conflict and diplomacy | Very high (oil, wider war) | Medium so far | High | Yes, but cause unconfirmed (CENTCOM says under investigation) |
+| Militants take hostages, including foreigners, at Barrick’s Reko Diq copper-gold project in Balochistan | Reko Diq mine attack (new) · Crime and security | Medium | Medium-high | Medium | Yes (Dec 5), situation unresolved, hostage numbers conflict |
+| Edmundo González returns to Venezuela after more than two years in exile | Venezuela opposition (new) · Politics and law | Medium | Medium | Medium-high | Yes (Dec 3) |
+| Migrant boat from Bargny, Senegal, sinks off Mauritania; at least 100 missing or dead | Atlantic migrant shipwrecks (new) · Society and culture | Medium | High | Medium | Not today (sank Dec 1); tolls conflict (AP 50, Reuters/Al Jazeera 100) |
+| Gaza hospitals have fuel for 5–6 days of minimum services | Gaza humanitarian crisis (new) · Conflict and diplomacy | Medium | High | Medium | Yes, but only one source read |
+| Indonesia: Papua unrest death toll reported at 62 | Papua unrest (new) · Crime and security | Low-medium | High | Medium | Headline only; could not find a full article |
 
-Last seven briefs: Nov 27: Congo Ebola outbreak · Health; Nov 28: Iran war · Conflict and diplomacy; Nov 29: Taiwan local elections · Politics and law; Nov 30: Spain general election · Politics and law; Dec 1: Yemen war · Conflict and diplomacy; Dec 2: Iran war · Conflict and diplomacy; Dec 3: Brazil economic slowdown · Economy and markets. Variety rules: counting the previous six days (Nov 28 to Dec 3), Conflict and diplomacy has three briefs and is at its limit. Iran war has two (Nov 28, Dec 2) and is at its storyline limit. Politics and law has two. Climate and disasters has none.
+Last seven briefs: Nov 28: Iran war · Conflict and diplomacy; Nov 29: Taiwan local elections · Politics and law; Nov 30: Spain general election · Politics and law; Dec 1: Yemen war · Conflict and diplomacy; Dec 2: Iran war · Conflict and diplomacy; Dec 3: Brazil economic slowdown · Economy and markets; Dec 4: Record El Niño · Climate and disasters. Variety rules: counting the previous six days (Nov 29 to Dec 4), no storyline or topic area is at its limit. Conflict and diplomacy has two (one slot left), Politics and law two, Iran war one (Dec 2). Technology has none.
 
 ## Why this story
-The WMO’s update is a global event with direct effects on food supply for tens of millions of people, and it moved on Thursday with a near-certain forecast lasting into 2027. The Iran war, Yemen and Ukraine candidates were blocked by the Conflict and diplomacy limit, and the latest Hormuz tanker claim is not a major new event. Ethiopia’s constitutional change was the strongest alternative but has lower reach.
+The encryption warning touches the security of systems used by billions, and Friday’s bitcoin crash below $43,000 was a fresh, measurable development. The F-16 loss near Hormuz was the strongest alternative and was allowed by the variety rules, but the cause is unconfirmed and the pilot is safe, so it did not yet change the situation. The Barrick hostage-taking was still unfolding with conflicting numbers.
 
 ## Sources for key facts
-- Strongest El Niño since modern records began in 1950 (per WMO) — RTÉ (AFP), Euronews, Inside Climate News; WMO press release
-- Near 100% through March, 90% through April, 80% through May; peak December–January — RTÉ (AFP), Euronews, Inside Climate News (March and May figures); WMO
-- Sea surface temperatures 3.7°C above normal in December, 3.8°C in January — RTÉ (AFP), Euronews; WMO
-- Subsurface water more than 8°C above average in parts — RTÉ (AFP), Euronews; WMO
-- Saulo quote “We are running out of superlatives for this event” — RTÉ (AFP), Inside Climate News
-- Guterres quote “planetary pressure cooker” — RTÉ (AFP), Euronews, Inside Climate News; WMO
-- About 49 million more people into acute food insecurity by end of 2027 (FAO/WFP) — RTÉ (AFP), Euronews, Inside Climate News; WMO
-- Peru and Ecuador emergencies; El Salvador, Honduras, Colombia, Panama, Fiji declarations — WMO press release, Inquisitr
-- November first month more than 2°C above pre-industrial (provisional Copernicus data) — RTÉ (AFP), Euronews, Inside Climate News, Inquisitr
-- 2024 the hottest year on record, helped by the last El Niño — RTÉ (AFP), Euronews
-- 2027 expected by some scientists to set a new heat record — Inside Climate News (Zeke Hausfather), Inquisitr (Michael McPhaden)
+- Bitcoin below $43,000 on Friday, down about 14% in 24 hours — Yahoo Finance (staff, David Hollerith), Motley Fool (price panel: day low $42,615, −14.12%)
+- Two-year low on Thursday — CBS News (with AP contributions), Euronews
+- NSA said AI companies reported discoveries affecting some cryptography; with quantum advances a “significant threat”; told national security system operators to speed post-quantum migration — CBS News, Euronews, VentureBeat
+- Joint NSA/CISA/ONCD statement: “do not present an immediate and widespread threat to that cryptography”; no algorithm named — CBS News, Euronews, VentureBeat
+- OpenAI, Anthropic and Google backed the call to upgrade encryption standards — CBS News, Euronews (Euronews lists eight companies)
+- Anthropic research (Monday, Nov 30) on a theoretical attack on the math behind two post-quantum standards; not usable against current systems — Euronews, CBS News, VentureBeat
+- No public evidence bitcoin’s cryptography has been broken — Yahoo Finance, Motley Fool
+- NSA: adversaries collecting encrypted data to decrypt later — CBS News, VentureBeat
+- Prince quote “this is no longer a drill” and advice to follow NSA guidance — CBS News, Euronews
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:El_Ni%C3%B1o_2026-_Sea_Surface_Temperature_Anomaly_(2025_vs_2026)_%E2%80%93_Updated_Daily_(SVS5688).jpg · public domain (NASA Scientific Visualization Studio) · credit used: Pacific sea surface temperature anomaly, October 27, 2026. Photo: NASA. Cropped to the 2026 globe.
+https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg · public domain (PD US NSA) · credit used: National Security Agency headquarters, Fort Meade, Maryland. Photo: National Security Agency. (Year of the photo is not given on Commons, so the caption has none.)
 
 ## Check this
-- Inquisitr reports that NOAA’s latest analysis says this El Niño still falls short of a record, depending on the measure used. Only one source carried this, so it was left out and the record claim is attributed to the WMO. NOAA’s next monthly update is due next week.
-- The November 2°C figure is provisional. Copernicus is expected to confirm it next week.
-- The map shows conditions on October 27, not today.
+- Bitcoin was still volatile overnight. Yahoo Finance said it recovered above $45,000 on Friday evening; later reports put it near $43,600–$44,800 on Saturday. The headline figure (“below $43,000”) refers to Friday’s low.
+- Thursday’s low is reported differently (CBS: about $51,000; Euronews: near $51,600), so the brief gives no figure for it.
+- The F-16 story may escalate if Iran is confirmed to have shot the jet down.
 
 ## Run
-- Gates: 21/21 passed
-- Pushed: 05:04 UTC · Verified live: 05:04 UTC · Hub: 204
+- Gates: 21/21 passed (Hugo build gates skipped in this repo, as expected)
+- Pushed: 05:05 UTC · Verified live: 05:05 UTC · Hub: 204
