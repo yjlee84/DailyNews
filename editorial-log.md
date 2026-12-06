@@ -1,45 +1,46 @@
-# Editorial log — Saturday, December 5, 2026
+# Editorial log — Sunday, December 6, 2026
 
-**Status:** Published No. 036  
-**Live:** https://euleridentity.com/news/2026-12-05  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-05` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 037  
+**Live:** https://euleridentity.com/news/2026-12-06  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-06` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **Bitcoin falls below $43,000 (about −14% in 24 hours) after NSA/CISA/ONCD warning that AI discoveries affect some encryption** | AI encryption warning (new) · Technology | Very high (encryption behind banking, messaging, government systems; crypto holders) | Medium-high | High (years of migration) | Yes: new Friday plunge; warning on Dec 2, two-year low Dec 3 |
-| US F-16 goes down near the Strait of Hormuz; pilot rescued; cause disputed, Iran claims a missile | Iran war · Conflict and diplomacy | Very high (oil, wider war) | Medium so far | High | Yes, but cause unconfirmed (CENTCOM says under investigation) |
-| Militants take hostages, including foreigners, at Barrick’s Reko Diq copper-gold project in Balochistan | Reko Diq mine attack (new) · Crime and security | Medium | Medium-high | Medium | Yes (Dec 5), situation unresolved, hostage numbers conflict |
-| Edmundo González returns to Venezuela after more than two years in exile | Venezuela opposition (new) · Politics and law | Medium | Medium | Medium-high | Yes (Dec 3) |
-| Migrant boat from Bargny, Senegal, sinks off Mauritania; at least 100 missing or dead | Atlantic migrant shipwrecks (new) · Society and culture | Medium | High | Medium | Not today (sank Dec 1); tolls conflict (AP 50, Reuters/Al Jazeera 100) |
-| Gaza hospitals have fuel for 5–6 days of minimum services | Gaza humanitarian crisis (new) · Conflict and diplomacy | Medium | High | Medium | Yes, but only one source read |
-| Indonesia: Papua unrest death toll reported at 62 | Papua unrest (new) · Crime and security | Low-medium | High | Medium | Headline only; could not find a full article |
+| **Tankers hit off Fujairah, IRGC claims five tankers ablaze, US F-16 down near Hormuz** | Iran war · Conflict and diplomacy | Very high (global oil shipping) | High | Long | Yes: attacks Fri and Sat, IRGC statement Sat evening, F-16 lost Fri |
+| US payrolls fall 6,000 in November, Fed hike still expected next week | US inflation and Fed rates · Economy and markets | High | Medium | Medium | Yes: jobs report Fri Dec 4 |
+| Congo Ebola outbreak reaches 12,550 confirmed cases, 6,209 deaths; vaccine trial in Ituri | Congo Ebola outbreak · Health | Medium (regional) | Very high | Long | New WHO figures Dec 4; slow story |
+| Sudan: UAE leaves the Sudan Quad after failed ceasefire talks | Sudan war (new) · Conflict and diplomacy | High | High | Long | Dec 2, older than 24 h |
+| Gambia presidential election held Dec 5 | Gambia election (new) · Politics and law | Low | Medium | Medium | Yes, results incomplete |
+| Gaza suspected meningitis cases quadruple | Gaza humanitarian crisis (new) · Health | Medium | High | Medium | UN figures Dec 4 |
 
-Last seven briefs: Nov 28: Iran war · Conflict and diplomacy; Nov 29: Taiwan local elections · Politics and law; Nov 30: Spain general election · Politics and law; Dec 1: Yemen war · Conflict and diplomacy; Dec 2: Iran war · Conflict and diplomacy; Dec 3: Brazil economic slowdown · Economy and markets; Dec 4: Record El Niño · Climate and disasters. Variety rules: counting the previous six days (Nov 29 to Dec 4), no storyline or topic area is at its limit. Conflict and diplomacy has two (one slot left), Politics and law two, Iran war one (Dec 2). Technology has none.
+Last seven briefs: Nov 29: Taiwan local elections · Politics and law; Nov 30: Spain general election · Politics and law; Dec 1: Yemen war · Conflict and diplomacy; Dec 2: Iran war · Conflict and diplomacy; Dec 3: Brazil economic slowdown · Economy and markets; Dec 4: Record El Niño · Climate and disasters; Dec 5: AI encryption warning · Technology. Variety rules: Iran war had one brief in the window (Dec 2), so today is its second and not on consecutive days. Conflict and diplomacy reaches its limit of three with today's brief. No storyline was blocked.
 
 ## Why this story
-The encryption warning touches the security of systems used by billions, and Friday’s bitcoin crash below $43,000 was a fresh, measurable development. The F-16 loss near Hormuz was the strongest alternative and was allowed by the variety rules, but the cause is unconfirmed and the pilot is safe, so it did not yet change the situation. The Barrick hostage-taking was still unfolding with conflicting numbers.
+Attacks on shipping spread to tankers at anchor off the UAE coast, outside the strait, while Iran's Guards claimed five more tankers burned and the US lost a fighter jet nearby. Together these are the biggest change in the war since the Dec 2 brief and bear directly on global oil supply. The US jobs report was the strongest runner-up but scored lower on severity. Ebola had new figures but less change than last week's brief.
 
 ## Sources for key facts
-- Bitcoin below $43,000 on Friday, down about 14% in 24 hours — Yahoo Finance (staff, David Hollerith), Motley Fool (price panel: day low $42,615, −14.12%)
-- Two-year low on Thursday — CBS News (with AP contributions), Euronews
-- NSA said AI companies reported discoveries affecting some cryptography; with quantum advances a “significant threat”; told national security system operators to speed post-quantum migration — CBS News, Euronews, VentureBeat
-- Joint NSA/CISA/ONCD statement: “do not present an immediate and widespread threat to that cryptography”; no algorithm named — CBS News, Euronews, VentureBeat
-- OpenAI, Anthropic and Google backed the call to upgrade encryption standards — CBS News, Euronews (Euronews lists eight companies)
-- Anthropic research (Monday, Nov 30) on a theoretical attack on the math behind two post-quantum standards; not usable against current systems — Euronews, CBS News, VentureBeat
-- No public evidence bitcoin’s cryptography has been broken — Yahoo Finance, Motley Fool
-- NSA: adversaries collecting encrypted data to decrypt later — CBS News, VentureBeat
-- Prince quote “this is no longer a drill” and advice to follow NSA guidance — CBS News, Euronews
+- Projectile hit a tanker ~18 nm east of Fujairah on Saturday, fire put out, crew “safe and accounted for” (UKMTO) — Geo News (Reuters), Arab News (AFP); also Jerusalem Post (Reuters)
+- Tanker fire ~9 nm east of Fujairah on Friday, crew injured — Geo News (Reuters), Arab News (AFP)
+- IRGC navy says five tankers hit by explosions and caught fire in eastern Hormuz, ships had switched off positioning, “off limits” route, vessels not named, cause not given — Geo News (Reuters), Arab News (AFP)
+- Unclear whether UKMTO incidents are among the five — Geo News (Reuters), Arab News (AFP)
+- F-16 down near Hormuz, pilot ejected near coast of Oman, CENTCOM: cause under investigation — CBS News, Al Jazeera (AP, Reuters)
+- First pickup by an unmanned US boat — CBS News (US official), Al Jazeera (AP, CNN sources)
+- Being examined as possible friendly fire, SAM not ruled out — CBS News (US officials); Al Jazeera reports the probe covers enemy fire or malfunction
+- Khatam al-Anbiya command says another US F-16 shot it down, “major operational error” — CBS News, Al Jazeera
+- Trump: pilot in “great shape”, “Nobody knows exactly what happened with the plane” (Fox News) — CBS News, Times of Israel live blog (agencies)
+- Iran shot down a US F-15E in April, both crew rescued — CBS News, Al Jazeera
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg · public domain (PD US NSA) · credit used: National Security Agency headquarters, Fort Meade, Maryland. Photo: National Security Agency. (Year of the photo is not given on Commons, so the caption has none.)
+https://commons.wikimedia.org/wiki/File:Shipping_vessel_anchored_at_Fujairah_Port_in_UAE.jpg · CC BY-SA 4.0 · credit used: Port of Fujairah, United Arab Emirates, 2017. Photo: Ginevrajocosa88, CC BY-SA 4.0. (Downloaded as the 1920px Commons thumbnail because the original returned HTTP 429.)
 
 ## Check this
-- Bitcoin was still volatile overnight. Yahoo Finance said it recovered above $45,000 on Friday evening; later reports put it near $43,600–$44,800 on Saturday. The headline figure (“below $43,000”) refers to Friday’s low.
-- Thursday’s low is reported differently (CBS: about $51,000; Euronews: near $51,600), so the brief gives no figure for it.
-- The F-16 story may escalate if Iran is confirmed to have shot the jet down.
+- Iranian accounts of the F-16 conflict: Mehr said Iranian air defences shot it down, while the Khatam al-Anbiya command blamed US friendly fire. The brief cites only the command. A Washington Post report (via Times of Israel) said the Pentagon believes an Iranian surface-to-air missile hit the jet. Not confirmed twice, left out.
+- A third tanker hit at anchor 15 nm east of Dibba (UKMTO via Reuters) was left out: only Reuters copies found.
+- The “large share of the world’s oil” line in Why it matters is context, not a sourced figure. Oil price reaction will only show when markets open Monday.
 
 ## Run
-- Gates: 21/21 passed (Hugo build gates skipped in this repo, as expected)
-- Pushed: 05:05 UTC · Verified live: 05:05 UTC · Hub: 204
+- Gates: 21/21 passed (Hugo build gates skipped, no Hugo site in this repo)
+- Pushed: 05:09:13 UTC · Verified live: 05:09:46 UTC · Hub: 204
+- Note: the checkout was a detached HEAD at origin/main with a stale local `main` branch, so the first `git push origin main` was rejected. Pushed with `git push origin HEAD:main` (fast-forward, no force).
