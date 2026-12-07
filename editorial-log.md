@@ -1,46 +1,51 @@
-# Editorial log — Sunday, December 6, 2026
+# Editorial log — Monday, December 7, 2026
 
-**Status:** Published No. 037  
-**Live:** https://euleridentity.com/news/2026-12-06  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-06` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 038  
+**Live:** https://euleridentity.com/news/2026-12-07  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-07` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **Tankers hit off Fujairah, IRGC claims five tankers ablaze, US F-16 down near Hormuz** | Iran war · Conflict and diplomacy | Very high (global oil shipping) | High | Long | Yes: attacks Fri and Sat, IRGC statement Sat evening, F-16 lost Fri |
-| US payrolls fall 6,000 in November, Fed hike still expected next week | US inflation and Fed rates · Economy and markets | High | Medium | Medium | Yes: jobs report Fri Dec 4 |
-| Congo Ebola outbreak reaches 12,550 confirmed cases, 6,209 deaths; vaccine trial in Ituri | Congo Ebola outbreak · Health | Medium (regional) | Very high | Long | New WHO figures Dec 4; slow story |
-| Sudan: UAE leaves the Sudan Quad after failed ceasefire talks | Sudan war (new) · Conflict and diplomacy | High | High | Long | Dec 2, older than 24 h |
-| Gambia presidential election held Dec 5 | Gambia election (new) · Politics and law | Low | Medium | Medium | Yes, results incomplete |
-| Gaza suspected meningitis cases quadruple | Gaza humanitarian crisis (new) · Health | Medium | High | Medium | UN figures Dec 4 |
+| **Eisenkot tells Herzog he has formed a government that could oust Netanyahu** | Israel government formation (new) · Politics and law | High (Israel, plus Gaza, Iran and West Bank policy) | High | Long | Yes: notification Sunday Dec 6 before the midnight deadline |
+| Tankers hit off Fujairah, Brent up about 1.3% to near $93 in Asia | Iran war · Conflict and diplomacy | Very high | High | Long | Weekend attacks, already covered Dec 6 |
+| AI selloff spills into Asia: Taiwan down 3.6% to 4%+, after Nvidia fell 11% Friday on a WSJ report that OpenAI missed revenue targets | AI stock selloff · Economy and markets | High | Medium | Medium | Yes: Monday Asian trading (Friday move older than 24 h) |
+| Israel kills Hamas military chief Nafez Sbeih in Gaza City | Gaza war (new) · Conflict and diplomacy | Medium | High | Medium | Yes: Sunday strike |
+| Militants kill eight at Barrick's Reko Diq mine in Pakistan, operations suspended | Balochistan insurgency (new) · Crime and security | Medium | High | Medium | Attack Dec 4, suspension Dec 5–6 |
+| Congo Ebola outbreak passes 12,600 confirmed cases (Dec 4 sitrep) | Congo Ebola outbreak · Health | Medium (regional) | Very high | Long | New figures, slow story |
+| Barrow wins third term in the Gambia | Gambia election (new) · Politics and law | Low | Medium | Medium | Yes: result Dec 6 |
 
-Last seven briefs: Nov 29: Taiwan local elections · Politics and law; Nov 30: Spain general election · Politics and law; Dec 1: Yemen war · Conflict and diplomacy; Dec 2: Iran war · Conflict and diplomacy; Dec 3: Brazil economic slowdown · Economy and markets; Dec 4: Record El Niño · Climate and disasters; Dec 5: AI encryption warning · Technology. Variety rules: Iran war had one brief in the window (Dec 2), so today is its second and not on consecutive days. Conflict and diplomacy reaches its limit of three with today's brief. No storyline was blocked.
+Last seven briefs: Nov 30: Spain general election · Politics and law; Dec 1: Yemen war · Conflict and diplomacy; Dec 2: Iran war · Conflict and diplomacy; Dec 3: Brazil economic slowdown · Economy and markets; Dec 4: Record El Niño · Climate and disasters; Dec 5: AI encryption warning · Technology; Dec 6: Iran war · Conflict and diplomacy. Variety rules: Iran war is at its limit (Dec 2 and Dec 6) and ran yesterday, and the weekend Fujairah attacks were already in the Dec 6 brief, so no major new event lifts it. Conflict and diplomacy is at its limit of three (Dec 1, 2, 6), which also counts against the Hamas chief killing. Politics and law has no brief in the previous six days.
 
 ## Why this story
-Attacks on shipping spread to tankers at anchor off the UAE coast, outside the strait, while Iran's Guards claimed five more tankers burned and the US lost a fighter jet nearby. Together these are the biggest change in the war since the Dec 2 brief and bear directly on global oil supply. The US jobs report was the strongest runner-up but scored lower on severity. Ebola had new figures but less change than last week's brief.
+Eisenkot's notification to Herzog is a formal decision that starts a seven-day clock for a Knesset vote that could end Netanyahu's long rule, with consequences for the Gaza war, Iran and the West Bank. The Iran war tanker attacks were blocked by the storyline limit and had no major new event beyond what the Dec 6 brief covered. The AI selloff was the strongest runner-up, but its biggest move came on Friday and Monday's Asian figures were mixed across sources.
 
 ## Sources for key facts
-- Projectile hit a tanker ~18 nm east of Fujairah on Saturday, fire put out, crew “safe and accounted for” (UKMTO) — Geo News (Reuters), Arab News (AFP); also Jerusalem Post (Reuters)
-- Tanker fire ~9 nm east of Fujairah on Friday, crew injured — Geo News (Reuters), Arab News (AFP)
-- IRGC navy says five tankers hit by explosions and caught fire in eastern Hormuz, ships had switched off positioning, “off limits” route, vessels not named, cause not given — Geo News (Reuters), Arab News (AFP)
-- Unclear whether UKMTO incidents are among the five — Geo News (Reuters), Arab News (AFP)
-- F-16 down near Hormuz, pilot ejected near coast of Oman, CENTCOM: cause under investigation — CBS News, Al Jazeera (AP, Reuters)
-- First pickup by an unmanned US boat — CBS News (US official), Al Jazeera (AP, CNN sources)
-- Being examined as possible friendly fire, SAM not ruled out — CBS News (US officials); Al Jazeera reports the probe covers enemy fire or malfunction
-- Khatam al-Anbiya command says another US F-16 shot it down, “major operational error” — CBS News, Al Jazeera
-- Trump: pilot in “great shape”, “Nobody knows exactly what happened with the plane” (Fox News) — CBS News, Times of Israel live blog (agencies)
-- Iran shot down a US F-15E in April, both crew rescued — CBS News, Al Jazeera
+- Eisenkot told Herzog on Sunday he had formed a government, shortly before the midnight deadline — Al Jazeera, Arab News (AP), Times of Israel live blog
+- Knesset must vote within seven days of notification — Arab News (AP), Al Jazeera ("by the coming Sunday")
+- 120 seats, 61 for a majority; Oct 27 election, Netanyahu bloc 53, Eisenkot bloc 48 — Al Jazeera, Arab News (AP); also IBTimes UK (AP-based)
+- Partners hold 47 seats — Arab News (AP), Times of Israel (Hebrew media reports); Al Jazeera says 46 confirmed. Both figures given in the brief
+- "Emergency government", broader talks to follow — Arab News (AP), Al Jazeera
+- Six lawmakers left Bennett's party and joined Yashar — Arab News (AP), Times of Israel
+- UTJ, seven seats, not yet agreed — Al Jazeera, Arab News (AP), Times of Israel
+- Status of seminary students unresolved — Times of Israel (UTJ statement), IBTimes UK
+- Eisenkot pledges to end broad draft exemptions — Arab News (AP), IBTimes UK, Al Jazeera ("universal military service")
+- Arab-led parties won a record 19 seats, not joining, could matter in the vote — Al Jazeera, Arab News (AP), IBTimes UK
+- Likud accused Eisenkot of relying on supporters of terrorism — Arab News (AP), Times of Israel
+- Netanyahu caretaker until the vote — Al Jazeera, IBTimes UK
+- Netanyahu on X: "We don't resign, we fight." — Arab News (AP), IBTimes UK
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:Shipping_vessel_anchored_at_Fujairah_Port_in_UAE.jpg · CC BY-SA 4.0 · credit used: Port of Fujairah, United Arab Emirates, 2017. Photo: Ginevrajocosa88, CC BY-SA 4.0. (Downloaded as the 1920px Commons thumbnail because the original returned HTTP 429.)
+https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(2)_P146_Jerusalem_Knesset_building.jpg · CC BY-SA 4.0 · credit used: The Knesset, Jerusalem, 2018. Photo: Fallaner, CC BY-SA 4.0. (Downloaded as the 1920px Commons thumbnail, already 4:3, resized to 1440×1080.)
 
 ## Check this
-- Iranian accounts of the F-16 conflict: Mehr said Iranian air defences shot it down, while the Khatam al-Anbiya command blamed US friendly fire. The brief cites only the command. A Washington Post report (via Times of Israel) said the Pentagon believes an Iranian surface-to-air missile hit the jet. Not confirmed twice, left out.
-- A third tanker hit at anchor 15 nm east of Dibba (UKMTO via Reuters) was left out: only Reuters copies found.
-- The “large share of the world’s oil” line in Why it matters is context, not a sourced figure. Oil price reaction will only show when markets open Monday.
+- Seat count conflict: AP and Hebrew media say 47, Al Jazeera says 46 confirmed. The brief gives both.
+- The Netanyahu X quote is confirmed by AP (via Arab News) and IBTimes UK, which draws heavily on AP. Not seen in a fully independent second outlet.
+- Times of Israel reported (headline only) that UTJ threatened to vote against a minority government sworn in before a deal. Left out, single source.
+- The Washington Post article returned HTTP 403 and was not used.
+- The Knesset vote could come as early as midweek, so the story may move quickly.
 
 ## Run
 - Gates: 21/21 passed (Hugo build gates skipped, no Hugo site in this repo)
-- Pushed: 05:09:13 UTC · Verified live: 05:09:46 UTC · Hub: 204
-- Note: the checkout was a detached HEAD at origin/main with a stale local `main` branch, so the first `git push origin main` was rejected. Pushed with `git push origin HEAD:main` (fast-forward, no force).
+- Pushed: 05:04:22 UTC · Verified live: 05:05:26 UTC · Hub: 204
