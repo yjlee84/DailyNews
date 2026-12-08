@@ -1,51 +1,44 @@
-# Editorial log — Monday, December 7, 2026
+# Editorial log — Tuesday, December 8, 2026
 
-**Status:** Published No. 038  
-**Live:** https://euleridentity.com/news/2026-12-07  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-07` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 039  
+**Live:** https://euleridentity.com/news/2026-12-08  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-08` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **Eisenkot tells Herzog he has formed a government that could oust Netanyahu** | Israel government formation (new) · Politics and law | High (Israel, plus Gaza, Iran and West Bank policy) | High | Long | Yes: notification Sunday Dec 6 before the midnight deadline |
-| Tankers hit off Fujairah, Brent up about 1.3% to near $93 in Asia | Iran war · Conflict and diplomacy | Very high | High | Long | Weekend attacks, already covered Dec 6 |
-| AI selloff spills into Asia: Taiwan down 3.6% to 4%+, after Nvidia fell 11% Friday on a WSJ report that OpenAI missed revenue targets | AI stock selloff · Economy and markets | High | Medium | Medium | Yes: Monday Asian trading (Friday move older than 24 h) |
-| Israel kills Hamas military chief Nafez Sbeih in Gaza City | Gaza war (new) · Conflict and diplomacy | Medium | High | Medium | Yes: Sunday strike |
-| Militants kill eight at Barrick's Reko Diq mine in Pakistan, operations suspended | Balochistan insurgency (new) · Crime and security | Medium | High | Medium | Attack Dec 4, suspension Dec 5–6 |
-| Congo Ebola outbreak passes 12,600 confirmed cases (Dec 4 sitrep) | Congo Ebola outbreak · Health | Medium (regional) | Very high | Long | New figures, slow story |
-| Barrow wins third term in the Gambia | Gambia election (new) · Politics and law | Low | Medium | Medium | Yes: result Dec 6 |
+| **Ebola supply drivers killed in Congo, WHO warns fighting is derailing the response** | Congo Ebola outbreak · Health | High (eastern Congo, cases in Uganda, Kenya, Nigeria) | Very high (12,600+ cases, 6,200+ deaths, no approved vaccine) | Long | Yes: attack announced Sunday, new displacement and staff evacuations, CDC figures updated Dec 7 |
+| Trump ties overseas troops and Ukraine aid to a US shutdown ahead of the Dec 11 deadline | US government funding fight · Politics and law | High | Medium (a threat, no shutdown yet) | Short to medium | Yes: statements Dec 7 |
+| Tesla and SpaceX end merger talks, Tesla shares fall about 10% | Tesla–SpaceX merger · Economy and markets | Medium (investors) | Low to medium | Medium | Yes: Dec 7 |
+| US strikes Iran-linked gas tankers as blockade enforcement intensifies | Iran war · Conflict and diplomacy | High | High | Long | Partly: continued enforcement, no new decision |
+| Hamas military wing chief killed in Israeli strike in Gaza City | Gaza war · Conflict and diplomacy | Medium | High | Medium | Yes |
+| NASA releases first Roman Space Telescope images | Roman Space Telescope · Science and space | Low | Low | Long | Yes: Dec 7 |
 
-Last seven briefs: Nov 30: Spain general election · Politics and law; Dec 1: Yemen war · Conflict and diplomacy; Dec 2: Iran war · Conflict and diplomacy; Dec 3: Brazil economic slowdown · Economy and markets; Dec 4: Record El Niño · Climate and disasters; Dec 5: AI encryption warning · Technology; Dec 6: Iran war · Conflict and diplomacy. Variety rules: Iran war is at its limit (Dec 2 and Dec 6) and ran yesterday, and the weekend Fujairah attacks were already in the Dec 6 brief, so no major new event lifts it. Conflict and diplomacy is at its limit of three (Dec 1, 2, 6), which also counts against the Hamas chief killing. Politics and law has no brief in the previous six days.
+Last seven briefs: 2026-12-01: Yemen war · Conflict and diplomacy; 2026-12-02: Iran war · Conflict and diplomacy; 2026-12-03: Brazil economic slowdown · Economy and markets; 2026-12-04: Record El Niño · Climate and disasters; 2026-12-05: AI encryption warning · Technology; 2026-12-06: Iran war · Conflict and diplomacy; 2026-12-07: Israel government formation · Politics and law. Variety rules: Iran war is at its limit (two briefs in seven days) and had no major new event. Conflict and diplomacy is at its limit (three briefs). Israel government formation ran yesterday and had no new decision. Health has not been used in seven days, and the Congo Ebola outbreak was last covered on 2026-11-27.
 
 ## Why this story
-Eisenkot's notification to Herzog is a formal decision that starts a seven-day clock for a Knesset vote that could end Netanyahu's long rule, with consequences for the Gaza war, Iran and the West Bank. The Iran war tanker attacks were blocked by the storyline limit and had no major new event beyond what the Dec 6 brief covered. The AI selloff was the strongest runner-up, but its biggest move came on Friday and Monday's Asian figures were mixed across sources.
+The Congo Ebola outbreak is the most severe story on the list, with more than 6,200 deaths, and Sunday’s killing of two supply drivers came with new evidence that fighting is cutting teams off from the areas with over 95% of new cases. The US shutdown threat has wide reach but is still a threat before Friday’s deadline. The Iran war and Gaza candidates were blocked by the storyline and topic-area limits.
 
 ## Sources for key facts
-- Eisenkot told Herzog on Sunday he had formed a government, shortly before the midnight deadline — Al Jazeera, Arab News (AP), Times of Israel live blog
-- Knesset must vote within seven days of notification — Arab News (AP), Al Jazeera ("by the coming Sunday")
-- 120 seats, 61 for a majority; Oct 27 election, Netanyahu bloc 53, Eisenkot bloc 48 — Al Jazeera, Arab News (AP); also IBTimes UK (AP-based)
-- Partners hold 47 seats — Arab News (AP), Times of Israel (Hebrew media reports); Al Jazeera says 46 confirmed. Both figures given in the brief
-- "Emergency government", broader talks to follow — Arab News (AP), Al Jazeera
-- Six lawmakers left Bennett's party and joined Yashar — Arab News (AP), Times of Israel
-- UTJ, seven seats, not yet agreed — Al Jazeera, Arab News (AP), Times of Israel
-- Status of seminary students unresolved — Times of Israel (UTJ statement), IBTimes UK
-- Eisenkot pledges to end broad draft exemptions — Arab News (AP), IBTimes UK, Al Jazeera ("universal military service")
-- Arab-led parties won a record 19 seats, not joining, could matter in the vote — Al Jazeera, Arab News (AP), IBTimes UK
-- Likud accused Eisenkot of relying on supporters of terrorism — Arab News (AP), Times of Israel
-- Netanyahu caretaker until the vote — Al Jazeera, IBTimes UK
-- Netanyahu on X: "We don't resign, we fight." — Arab News (AP), IBTimes UK
+- Two men moving Ebola response supplies killed in an armed attack, announced by Tedros on Sunday, worked for a company the WHO uses — STAT (AP), Al Jazeera (AFP, Reuters), The Spokesman-Review (Bloomberg)
+- More than 12,600 confirmed cases and more than 6,200 deaths since May — The Spokesman-Review (Bloomberg, citing government report: 12,668 and 6,289), CDC situation summary (12,758 and 6,332 as of Dec 5), WHO Disease Outbreak News Dec 4 (12,550 and 6,209 as of Dec 2)
+- Bundibugyo virus, no approved vaccine or treatment, fastest-growing outbreak on record — STAT (AP), The Spokesman-Review (Bloomberg), WHO DON (only trial candidates)
+- Over 95% of new cases in Ituri, Haut-Uélé and North Kivu — STAT (AP), Al Jazeera, consistent with WHO DON 21-day figures
+- Cantine attacks killed 94 and forced 34,000 to flee, 74,000 displaced in North Kivu and 40,000 in Ituri, 31 WHO staff evacuated or moved from seven Ituri health zones — Al Jazeera, The Spokesman-Review (Bloomberg)
+- Tedros quotes (“actively derailing the Ebola response”, “If this violence does not stop now…”) — STAT (AP), Al Jazeera, The Spokesman-Review (Bloomberg)
+- Vaccine trial in Bunia — Al Jazeera, WHO DON
+- Cases in Uganda, Kenya and Nigeria — CDC, ECDC, WHO DON
+- Left out (single source only): Bloomberg’s 280 deaths in the week to Dec 3, Reuters’ checkpoint location on the North Kivu–Ituri border, the Contact Group call for a ceasefire.
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(2)_P146_Jerusalem_Knesset_building.jpg · CC BY-SA 4.0 · credit used: The Knesset, Jerusalem, 2018. Photo: Fallaner, CC BY-SA 4.0. (Downloaded as the 1920px Commons thumbnail, already 4:3, resized to 1440×1080.)
+https://commons.wikimedia.org/wiki/File:Health_workers_prepare_to_bury_an_infant_during_the_Ebola_breakout_in_Bembi_in_DR_Congo_%C2%A9_UNOCHA_Priscilla_Lecomte_(No_cropped).jpg · CC BY-SA 2.0 · credit used: Near Bunia, Ituri, 2026. Photo: UNOCHA/Priscilla Lecomte, CC BY-SA 2.0.
 
 ## Check this
-- Seat count conflict: AP and Hebrew media say 47, Al Jazeera says 46 confirmed. The brief gives both.
-- The Netanyahu X quote is confirmed by AP (via Arab News) and IBTimes UK, which draws heavily on AP. Not seen in a fully independent second outlet.
-- Times of Israel reported (headline only) that UTJ threatened to vote against a minority government sworn in before a deal. Left out, single source.
-- The Washington Post article returned HTTP 403 and was not used.
-- The Knesset vote could come as early as midweek, so the story may move quickly.
+- Case and death totals differ slightly between the CDC, WHO and Congolese government reports because of different cut-off dates. The brief uses lower bounds that all three support.
+- The photo shows a safe-burial team in August 2026. The alt text and caption do not mention the burial of an infant described on Commons.
+- The local `main` branch in the runner was stale (detached HEAD). The brief was pushed as `HEAD:main`, a normal fast-forward of origin/main. No force-push.
 
 ## Run
-- Gates: 21/21 passed (Hugo build gates skipped, no Hugo site in this repo)
-- Pushed: 05:04:22 UTC · Verified live: 05:05:26 UTC · Hub: 204
+- Gates: 21/21 passed (Hugo build gates skipped in this repo, as expected)
+- Pushed: 05:08:01 UTC · Verified live: 05:08:35 UTC · Hub: 204
