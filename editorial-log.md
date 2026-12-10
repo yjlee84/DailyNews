@@ -1,47 +1,45 @@
-# Editorial log — Wednesday, December 9, 2026
+# Editorial log — Thursday, December 10, 2026
 
-**Status:** Published No. 040  
-**Live:** https://euleridentity.com/news/2026-12-09  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-09` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 041  
+**Live:** https://euleridentity.com/news/2026-12-10  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-10` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **AfD’s Siegmund elected Saxony-Anhalt premier, first far-right state leader in Germany since WWII** | AfD in power in Saxony-Anhalt · Politics and law | High (Germany, EU politics) | High (extremist-classified party controls state schools, police) | Long | Yes: vote held Tuesday Dec 8 |
-| Iran keeps hitting tankers in Hormuz, US sanctions Iranian oil shipping network | Iran war · Conflict and diplomacy | High | High | Long | Partly: new sanctions and Iranian mine claims, no new decision |
-| US shutdown deadline Dec 11, Trump ties troops and Ukraine aid to funding | US government funding fight · Politics and law | High | Medium | Short to medium | No decision yet |
-| Macron announces eight new nuclear reactors to run from 2050 | French nuclear expansion · Economy and markets | Medium | Low to medium | Long | Yes: Dec 8 announcement |
-| Nigeria’s Tinubu signs amendment creating state police | Nigeria state police · Politics and law | High (Nigeria) | Medium | Long | Yes: Dec 8 |
-| Congo plans to double its army, US stops paying Ebola responder hazard bonuses | Congo Ebola outbreak · Health | High | Very high | Long | Yes, but storyline ran yesterday |
-| US Supreme Court hears Arizona proof-of-citizenship voting case | US voting rules · Politics and law | Medium | Medium | Long | Hearing only, no ruling |
+| **Fed raises rates to 4%–4.25%, signals at least two more hikes in 2027** | US inflation and Fed rates · Economy and markets | Very high (US borrowers, global rates) | Medium to high | Long | Yes: FOMC decision Wednesday Dec 9 |
+| Saudi Arabia and Houthis escalate, air strikes intensify on Sanaa | Yemen war · Conflict and diplomacy | High (Yemen, Gulf) | High | Long | Yes: escalation, details not yet verified |
+| Rubio calls for immediate 90-day ceasefire in Sudan | Sudan war · Conflict and diplomacy | High | Very high | Long | Partly: a call, no deal |
+| US House passes stopgap funding bill as shutdown deadline nears | US government funding fight · Politics and law | High | Medium | Short | Partly: Senate vote still pending |
+| Colombia’s president says drone attack targeted his helicopter, one killed | Colombia political violence · Crime and security | Medium | Medium | Medium | Yes: Dec 9 |
+| Nipah virus outbreak kills five in southern India | Nipah outbreak in India · Health | Medium | High locally | Medium | Yes: new deaths |
+| WHO calls for six-month truce to contain Congo Ebola outbreak | Congo Ebola outbreak · Health | High | Very high | Long | Statement only, no decision |
 
-Last seven briefs: 2026-12-02: Iran war · Conflict and diplomacy; 2026-12-03: Brazil economic slowdown · Economy and markets; 2026-12-04: Record El Niño · Climate and disasters; 2026-12-05: AI encryption warning · Technology; 2026-12-06: Iran war · Conflict and diplomacy; 2026-12-07: Israel government formation · Politics and law; 2026-12-08: Congo Ebola outbreak · Health. Variety rules: Iran war has two briefs in the last seven (one in the six-day window) and had no major new event. Congo Ebola outbreak ran yesterday, so it is blocked for consecutive days. Politics and law has one brief in the window, so today’s brief is its second. Europe had not been covered in seven days.
+Last seven briefs: 2026-12-03: Brazil economic slowdown · Economy and markets; 2026-12-04: Record El Niño · Climate and disasters; 2026-12-05: AI encryption warning · Technology; 2026-12-06: Iran war · Conflict and diplomacy; 2026-12-07: Israel government formation · Politics and law; 2026-12-08: Congo Ebola outbreak · Health; 2026-12-09: AfD in power in Saxony-Anhalt · Politics and law. Variety rules: no storyline is at its limit. Politics and law has two briefs in the window (not at limit). Economy and markets has one (Dec 3), so today is its second. "US inflation and Fed rates" last ran on 2026-11-11, outside the window, and that name is reused. Congo Ebola outbreak is allowed (one brief in window, not consecutive) but had no new decision.
 
 ## Why this story
-For the first time since World War II a far-right party leads a German state, after five lawmakers from other parties helped elect the AfD’s Ulrich Siegmund. It is a definite decision with lasting effects on German and European politics. The Iran war had more ongoing harm but no new decision, and the Congo Ebola story was blocked because it ran yesterday.
+The Fed’s second hike in three months, with officials now projecting more increases in 2027, is a definite decision that changes borrowing costs for hundreds of millions of people and moves rates worldwide. It also deepens an open clash with the White House over central bank independence. The Saudi–Houthi escalation and the Sudan ceasefire call were serious but either unverified in detail or not yet a decision.
 
 ## Sources for key facts
-- Siegmund elected premier Tuesday, first far-right politician to lead a German state since WWII — CBS News, Al Jazeera (DPA), JTA
-- 41 votes in the first round, 44 in the second, 42 needed — CBS News, Al Jazeera (DPA), JTA
-- AfD holds 39 of 83 seats, five votes from other groups — Al Jazeera (DPA), JTA, Reuters (hosted on The Times of Israel, Dec 5 preview, for seats)
-- AfD 43.8% on September 6, CDU 17.2% — CBS News, Reuters (hosted on The Times of Israel); JTA gives “nearly 44%”
-- Siegmund is 36 — CBS News, Reuters (hosted on The Times of Israel)
-- Mainstream “firewall” and rival candidates from the CDU and Left Party — Al Jazeera (DPA), JTA, Reuters (hosted on The Times of Israel)
-- State intelligence service classifies the Saxony-Anhalt branch as right-wing extremist — CBS News, JTA, Reuters (hosted on The Times of Israel)
-- Government shapes schooling and policing — CBS News, Al Jazeera (Siegmund’s pledges on school texts and police patrols)
-- Jewish organizations voiced alarm — Al Jazeera (European Jewish Congress), JTA (Central Council of Jews, AJC Berlin, others)
-- Left out (single source only): Merz’s “profound turning point” quote (Al Jazeera), Steinmeier’s open letter (Al Jazeera), Schulze’s warning to crossover voters (JTA), street clashes in Magdeburg (Al Jazeera), Siegmund’s specific pledges, AfD lead in national polls (Reuters).
+- Quarter-point hike to 4%–4.25% Wednesday, second hike in three months after September — Yahoo Finance, ABC News, Al Jazeera, StockAnalysis, NorthJersey.com (on Yahoo Finance)
+- Vote was unanimous — Yahoo Finance, StockAnalysis (12–0); Al Jazeera also says all members voted for it
+- At least two more hikes signaled for 2027; nine of 18 see two, eight see three — Yahoo Finance, NorthJersey.com (on Yahoo Finance); ABC News (“at least two”)
+- PCE inflation 3.8% in the 12 months to October, up from 3.6% — ABC News, StockAnalysis
+- Trump criticized the hike on social media and wrote to Fed officials urging cuts — Yahoo Finance (citing NYT on the letters), NorthJersey.com, ABC News, Al Jazeera
+- Warsh did not receive the email himself, heard about it from other officials — Yahoo Finance (article and live blog), ABC News
+- Quote “has remained too high” — Yahoo Finance live blog, ABC News
+- Effect on variable-rate cards, HELOCs and adjustable mortgages — NorthJersey.com (on Yahoo Finance), Yahoo Finance
+- No wire agency text in any of these; all are staff-written.
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:2018-11-29_Plenarsaal_Landtag_Sachsen-Anhalt-1799.jpg · CC BY-SA 3.0 DE · credit used: Landtag of Saxony-Anhalt, Magdeburg, 2018. Photo: Olaf Kosinsky, CC BY-SA 3.0 DE.
+https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg · Public domain (Federal Reserve) · credit used: Eccles Building, Washington, 2011. Photo: Federal Reserve.
 
 ## Check this
-- The Commons file is titled “Plenarsaal” but shows the building’s exterior with EU, German and state flags. The alt text describes what the photo actually shows.
-- The original file was rate-limited (HTTP 429), so the 1920px Commons thumbnail was used, cropped to 4:3 and resized to 1440×1080.
-- First-round tallies for the other candidates differ by round between sources (JTA: CDU 26 in round one; Al Jazeera: CDU 25 in round two), so they were left out.
-- The Washington Post and Anadolu articles could not be opened in full (403 / no body), so they were not used.
+- Al Jazeera says a White House aide emailed Fed governors urging hikes, which contradicts the other outlets (urging cuts). Likely an error at Al Jazeera. The brief says only that Trump wrote to officials urging cuts.
+- Yahoo Finance says the September projections had half of officials expecting one 2027 hike, while NorthJersey.com says none were projected. Left out of the brief.
+- Al Jazeera reports the US lost 6,000 jobs in November and the Bank of Canada also hiked to 2.75%. Not confirmed by a second source, left out.
 
 ## Run
-- Gates: 21/21 passed (Hugo build gates skipped in this repo, as expected)
-- Pushed: 05:10:19 UTC · Verified live: 05:11:09 UTC · Hub: 204
+- Gates: 21/21 passed (Hugo build gates skipped by the script, as expected)
+- Pushed: 05:04 UTC · Verified live: 05:05 UTC · Hub: 204
