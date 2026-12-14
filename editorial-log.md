@@ -1,51 +1,46 @@
-# Editorial log — Sunday, December 13, 2026
+# Editorial log — Monday, December 14, 2026
 
-**Status:** Published No. 044  
-**Live:** https://euleridentity.com/news/2026-12-13  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-13` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 045  
+**Live:** https://euleridentity.com/news/2026-12-14  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-14` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **Blasts at the Prva Iskra explosives factory in Baric, Serbia, kill 11 and injure more than 1,700; whole town evacuated** | Serbia explosives factory blast · Climate and disasters | Medium to high (6,000 evacuated, 1,700+ injured, regional security questions) | High | Medium (investigation, possible sabotage) | Yes: Sat Dec 12 |
-| Trump hosts G20 leaders at Doral, Dec 14–15, with a Trump–Xi meeting and Putin joining remotely | G20 Miami summit · Conflict and diplomacy | High | Medium | Medium | Not yet: summit starts Monday |
-| Republicans win the last two Louisiana House runoffs, settling the next House (Democratic majority) | US midterm elections · Politics and law | High | Medium | Long | Yes: Sat Dec 12 |
-| Ukraine holiday ceasefires and 3,404-prisoner swap: follow-up | Russia–Ukraine war · Conflict and diplomacy | High | High | Long | No new decision since the Dec 12 brief |
-| DeepSeek reportedly seeks about $250 billion valuation in a Shanghai IPO | DeepSeek IPO · Technology | Medium | Low | Medium | Reported Dec 12 (single source seen) |
-| Peru’s Senate votes to end the informal-mining registry despite protests | Peru informal mining · Climate and disasters | Medium | Medium | Long | Yes: Sat Dec 12 |
-| Congo Ebola outbreak | Congo Ebola outbreak · Health | High | Very high | Long | No new figures found since the Dec 8 brief |
+| **Magnitude 5.8 earthquake in Huining County, Gansu, kills at least 39, injures 88; about 41 trapped** | Gansu earthquake · Climate and disasters | Medium to high (two provinces, rural population in winter) | High | Medium (recovery, toll may rise) | Yes: Mon Dec 14, 05:13 local |
+| G20 leaders’ summit at Doral, Miami, Dec 14–15, with a Trump–Xi dinner on Tuesday | G20 Miami summit · Conflict and diplomacy | High | Medium | Medium | Not yet: sessions start Monday US time |
+| Congo Ebola outbreak passes 13,000 confirmed cases, nearly half dead | Congo Ebola outbreak · Health | High | Very high | Long | New figures Dec 9–11, but storyline ran Dec 8 and nothing new in 24 hours |
+| Serbia Baric explosives factory blast: follow-up | Serbia explosives factory blast · Climate and disasters | Medium | High | Medium | No Dec 13 update found; ran yesterday |
+| Somali army helicopter crash kills all 13 aboard (Dec 12) | Somalia helicopter crash · Crime and security | Low | Medium | Short | Dec 12 |
+| Paraguay storm kills at least 12 in Asunción (Dec 10–11) | Paraguay storm · Climate and disasters | Medium | Medium | Short | No, Dec 10–11 |
 
-Last seven briefs: 2026-12-06: Iran war · Conflict and diplomacy; 2026-12-07: Israel government formation · Politics and law; 2026-12-08: Congo Ebola outbreak · Health; 2026-12-09: AfD in power in Saxony-Anhalt · Politics and law; 2026-12-10: US inflation and Fed rates · Economy and markets; 2026-12-11: Israel government formation · Politics and law; 2026-12-12: Russia–Ukraine war · Conflict and diplomacy. Variety rules: Politics and law is at its limit (Dec 7, 9, 11), which blocks the Louisiana runoffs. "Israel government formation" is at its storyline limit. "Russia–Ukraine war" ran yesterday, so it cannot run today without a major new event, and none was found. Climate and disasters has no brief in the window.
+Last seven briefs: 2026-12-07: Israel government formation · Politics and law; 2026-12-08: Congo Ebola outbreak · Health; 2026-12-09: AfD in power in Saxony-Anhalt · Politics and law; 2026-12-10: US inflation and Fed rates · Economy and markets; 2026-12-11: Israel government formation · Politics and law; 2026-12-12: Russia–Ukraine war · Conflict and diplomacy; 2026-12-13: Serbia explosives factory blast · Climate and disasters. Variety rules: Politics and law is at its limit (Dec 7, 9, 11). "Israel government formation" is at its storyline limit. "Serbia explosives factory blast" ran yesterday. Climate and disasters has one brief in the window, so today's makes two, within the limit of three. "Gansu earthquake" is a new storyline.
 
 ## Why this story
-The Baric blasts are a definite, large event from the last 24 hours: 11 dead, more than 1,700 injured and a town of about 6,000 evacuated, with the defence minister refusing to rule out sabotage at a state-owned explosives plant. The G20 summit has not started, the Louisiana runoffs were blocked by the Politics and law limit, and the Ukraine storyline ran yesterday with no new decision since. Searches today returned little dated December 12–13 coverage in health, science and Africa, so those areas had no strong candidate.
+The Gansu earthquake is the largest definite event of the last 24 hours: at least 39 dead, 88 injured and about 41 trapped in snow, in two provinces. The G20 summit had not yet opened at publication time, and Ebola has no new development since the figures of Dec 9–11 while its storyline ran on Dec 8. Searches for Latin America, South Asia, Africa and science returned no stronger candidate dated Dec 13–14.
 
 ## Sources for key facts
-- Series of explosions at the Prva Iskra factory in Baric, before dawn Saturday — PBS NewsHour (AP, 3:40 a.m.), Radio Free Europe/Radio Liberty (with Reuters, 3:30 a.m.), RTÉ News (AFP/Reuters, 3:30 a.m.)
-- About 30 km from Belgrade — RTÉ News (30 km), PBS NewsHour (AP, 29 km); RFE/RL says about 25 km
-- At least 11 killed — PBS NewsHour (AP), RFE/RL, RTÉ News, ABC News (Luka Causic, emergency official)
-- A firefighter among the dead — RFE/RL, RTÉ News
-- More than 1,700 injured, per acting PM Djuro Macut — ABC News, PBS NewsHour (AP, more than 1,770), RTÉ News (over 1,700)
-- 41 children injured, one in intensive care — PBS NewsHour (AP), RTÉ News
-- Magnitude 2.8 tremor — PBS NewsHour (AP), ABC News
-- Whole town evacuated, about 6,000 residents — PBS NewsHour (AP), RTÉ News, ABC News (entire settlement); RFE/RL says 6,500
-- Tap water warning — PBS NewsHour (AP), RFE/RL, ABC News
-- Gasic: small number of employees present; sabotage not ruled out — PBS NewsHour (AP), RFE/RL, RTÉ News, ABC News. Quote wording from RFE/RL (Tanjug); other outlets translate it slightly differently
-- Organised-crime prosecutor investigating with police and army — PBS NewsHour (AP), RTÉ News
-- Three days of mourning from Sunday (Dec 13–15) — PBS NewsHour (AP), RTÉ News, ABC News
-- Caretaker government after a student movement defeated Vucic’s government in October — PBS NewsHour (AP), RTÉ News
-- State-owned / state-controlled plant — ABC News, RFE/RL
+- Quake hit Huining County, Gansu, at 5:13 a.m. Monday local time — CBS News (AP), France 24 (AFP), UPI, ABC News (AP)
+- At least 39 dead: 37 in Gansu, 2 in Ningxia (Xiji County), per local authorities via Xinhua — UPI, France 24 (AFP), CBS News (AP), Xinhua
+- 88 injured, per state media — CBS News (AP), ABC News (AP), France 24 (AFP; its main text also says 90)
+- About 41 believed trapped — CBS News (AP), France 24 (AFP)
+- Magnitude 5.8 (Chinese monitors) vs 5.4 (USGS), depth about 10 km — CBS News (AP), France 24 (AFP), UPI
+- Snow partly covering rubble on state TV / snowy weather in mountainous rural areas — CBS News (AP, CCTV), France 24 (AFP)
+- 921 rescue personnel, 202 vehicles, 26 dogs — UPI, France 24 (AFP); AP says “more than 900”
+- Xi, in Miami for the G20, called for “all-out” rescue efforts and to minimise casualties — France 24 (AFP), UPI
+- Eastern Gansu is a major earthquake zone — CBS News (AP, citing Britannica) only; see Check this
+- December 2023 Gansu–Qinghai quake killed more than 120 — CBS News (AP: at least 126), France 24 (AFP: around 150)
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg · CC BY-SA 4.0 · credit used: Baric explosives factory on the Sava, 2015. Photo: Bjoertvedt, CC BY-SA 4.0. (Aerial view from 2015, before the blast. Cropped from 16:9 to 4:3 around the factory.)
+https://commons.wikimedia.org/wiki/File:Huining,_Baiyin,_Gansu,_China_-_panoramio.jpg · CC BY 3.0 · credit used: Huining County, Gansu, 2008. Photo: hexg, CC BY 3.0. (Snowy terraced hills in Huining in February 2008, long before the quake. Already 4:3, resized only.)
 
 ## Check this
-- Injury count varies: RFE/RL says more than 1,500, ABC News Australia 1,600, AP and ABC News 1,700–1,770, and ABC News’s lede says nearly 2,000 per local authorities. The brief uses “more than 1,700”, attributed to the acting prime minister. Figures may count everyone who sought care.
-- The death toll may rise as the search continues. No update dated December 13 was found at publication time.
-- Cause unknown. Watch for any finding of sabotage, which would change the story’s scope.
-- The photo is from 2015 and shows the plant before the explosions.
+- The sentence “Eastern Gansu lies in one of China’s most active earthquake zones” was confirmed only by AP (citing Britannica). It should have been cut before publishing under the two-source rule. Consider removing it in a manual follow-up (this run does not edit published briefs).
+- The death toll (39 as of 10 a.m. Beijing time) is likely to rise while 41 people remain trapped.
+- Injury count: AFP gives 88 and 90 in different places. The brief uses 88, attributed to state media.
+- The photo shows the area in 2008, not the damage.
 
 ## Run
 - Gates: 21/21 passed (Hugo build gates skipped in this repo, as expected)
-- Pushed: 05:03:42 UTC · Verified live: 05:04:16 UTC · Hub: 204
+- Pushed: 05:07:27 UTC · Verified live: 05:08:17 UTC · Hub: 204
