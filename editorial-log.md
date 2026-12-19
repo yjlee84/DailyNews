@@ -1,46 +1,45 @@
-# Editorial log — Friday, December 18, 2026
+# Editorial log — Saturday, December 19, 2026
 
-**Status:** Published No. 049  
-**Live:** https://euleridentity.com/news/2026-12-18  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-18` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 050  
+**Live:** https://euleridentity.com/news/2026-12-19  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-19` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **Philippine Senate convicts VP Sara Duterte 15-4-1, removing her and barring her from office** | Sara Duterte impeachment · Politics and law | High (Philippines; she led 2028 presidential polls) | High | Long (reshapes 2028 election) | Yes: verdict Thu Dec 17 |
-| Iran hits at least eight tankers in a day across the Gulf; Brent near $89 | Iran war · Conflict and diplomacy | Very high (oil, shipping) | High | Long | Yes: Dec 16–17 |
-| ECB raises deposit rate to 2.75%, third hike this year | ECB rates and euro inflation · Economy and markets | High (euro area) | Medium | Long | Yes, but widely expected |
-| Chinakuri coal mine blast in West Bengal, toll rises to 36 | West Bengal coal mine blast · Climate and disasters | Low to medium | High for those affected | Short to medium | Yes (search summaries only, not read in full) |
-| Trump vetoes Epstein records bill; House override vote planned | Epstein files · Politics and law | Medium (US) | Low to medium | Medium | Yes (search summary only) |
-| Russia–Ukraine prisoner exchange | Russia–Ukraine war · Conflict and diplomacy | Medium | Medium | Short | Yes (search summary only) |
+| **Iran hits at least eight oil tankers in 24 hours, most since the war began; Brent +4% to $89.66** | Iran war · Conflict and diplomacy | Very high (oil, shipping, Gulf states) | High | Long | Yes: record day Dec 16–17, follow-up threats and reports Dec 18; site last covered the war Dec 6 |
+| Bank of Japan raises its policy rate to 1.5%, a 31-year high, in a 7–2 vote | Bank of Japan rates · Economy and markets | High (Japan, global bond and currency markets) | Medium | Long | Yes: Dec 18, but widely expected |
+| House fails to pass the annual defense bill (NDAA) 205–216, ending a 65-year streak | US defense bill · Politics and law | Medium (US) | Low to medium | Medium | Yes: Dec 17 |
+| Israeli shell kills four Nepali UN peacekeepers on the Golan Heights | Golan peacekeepers · Conflict and diplomacy | Low to medium | High for those affected | Short to medium | Dec 16; toll updated since |
+| Andes landslide in Huancavelica, Peru: at least 19 dead, 13 missing | Peru landslide · Climate and disasters | Low | High for those affected | Short | Yes (tolls conflict: 13, 19, 21) |
+| US measles deaths in 2026 rise to 22 (CDC) | US measles resurgence · Health | Medium (US) | Medium | Long | Yes: Dec 18 (search summary only, not read in full) |
 
-Last seven briefs: 2026-12-11: Israel government formation · Politics and law; 2026-12-12: Russia–Ukraine war · Conflict and diplomacy; 2026-12-13: Serbia explosives factory blast · Climate and disasters; 2026-12-14: Gansu earthquake · Climate and disasters; 2026-12-15: G20 Miami summit · Conflict and diplomacy; 2026-12-16: Sudan civil war · Conflict and diplomacy; 2026-12-17: Congo Ebola outbreak · Health. Variety rules: Conflict and diplomacy is at its limit of three (Dec 12, 15, 16). "Iran war" last ran Dec 6 and is not at its storyline limit. Politics and law has one brief in the window (Dec 11). No storyline is at its limit.
+Last seven briefs: 2026-12-12: Russia–Ukraine war · Conflict and diplomacy; 2026-12-13: Serbia explosives factory blast · Climate and disasters; 2026-12-14: Gansu earthquake · Climate and disasters; 2026-12-15: G20 Miami summit · Conflict and diplomacy; 2026-12-16: Sudan civil war · Conflict and diplomacy; 2026-12-17: Congo Ebola outbreak · Health; 2026-12-18: Sara Duterte impeachment · Politics and law. Variety rules: in the counting window (Dec 13–18 plus today), Conflict and diplomacy has two briefs (Dec 15, 16), so today’s brief brings it to three, the limit. Climate and disasters has two. "Iran war" last ran Dec 6 and has no brief in the window. No storyline is at its limit.
 
 ## Why this story
-The Gulf tanker escalation (Iran's most tanker strikes in a single day of the war) had the widest reach, but a fourth Conflict and diplomacy brief in seven days would break the topic-area preference, and the Duterte verdict is close in impact: a decisive event on the day that removes the leading candidate for the Philippines' 2028 presidential election and bars her for life. The ECB hike was expected and moved less. This is the second day running that the tanker story was blocked by the topic-area rule; if it escalates again, it has a strong claim once Dec 12 drops out of the window.
+The tanker wave was the widest-reaching story for the second day running and was blocked yesterday only by the topic-area rule. With Dec 12 out of the window, Conflict and diplomacy has room for one more brief. Iran’s record day of attacks spread the campaign from the Strait of Hormuz to Basra and Fujairah, and lifted Brent about 4%. The Bank of Japan hike was expected and moved markets less.
 
 ## Sources for key facts
-- Convicted Dec 17 by 15 guilty, 4 not guilty, 1 abstention on the unexplained-wealth article; removed and disqualified from public office — GMA News, SunStar, Latin Times
-- Four senators ruled unable to vote; threshold set at 14 of 20 — GMA News, SunStar, Latin Times (Al Jazeera, Dec 16, described the same basis before the vote)
-- About P817 million in unexplained wealth — GMA News (P817 million), SunStar (P817.87 million); "nearly $13 million" missing from or inconsistent with declarations — Al Jazeera (Dec 16), Latin Times ("about $13 million")
-- House impeached her in May on four articles; prosecutors dropped three — Al Jazeera, Latin Times (withdrawn in October)
-- Duterte calls the case "political persecution" — Al Jazeera, Latin Times
-- Front-runner for 2028 — Al Jazeera, Latin Times
-- Legal team to study remedies — GMA News (spokesman Panelo), Latin Times (defence spokesperson Michael Poa)
-- Marcos respected the verdict and asked the public to respect it — GMA News, Reuters (hosted on Interaksyon/Philstar)
-- Marcos must nominate a successor confirmed by both houses of Congress — SunStar, Latin Times
+- At least eight oil tankers hit in 24 hours, the most in a day since the war began in February; six carrying crude — Reuters (hosted on Iran International), The Defense Post (Reuters), Marine Insight; Democracy Now ("record wave", six of eight were tankers)
+- Drones hit two tankers near Basra, one set ablaze, both crews evacuated — Reuters (hosted on Iran International), The Defense Post (Reuters), Marine Insight
+- At least two tankers damaged off Fujairah near a ship-to-ship transfer area — Reuters (hosted on Iran International), The Defense Post (Reuters), Marine Insight; Al Jazeera (Ocean Loyalty struck at anchor off Fujairah)
+- UKMTO: unidentified projectile struck a tanker crossing Hormuz early Thursday — Reuters (hosted on Iran International), The Defense Post, Marine Insight
+- Brent rose about 4% and settled at $89.66 on Dec 17 — Admiral Markets ($89.66, +4.04%); consistent with Reuters (hosted on Iran International), Brent settled $86.18 on Dec 16, and Gulf News, Brent down 12 cents to $89.54 early Friday
+- IRGC navy: four tankers on fire after using "unauthorized routes"; "new phase" of control over the strait — The Defense Post (Reuters), Reuters (hosted on Iran International), Al Jazeera; unverified per Gulf News and Admiral Markets (citing Reuters)
+- US blockade on Iranian oil to force a deal — The Defense Post, Al Jazeera
+- Iran ordered forces to strike US warships to break the blockade — The Defense Post, Al Jazeera (Mohsen Rezaei: forces "have received their orders")
+- Araghchi: no backing down until a "dignified agreement" — Gulf News, Democracy Now
+- Qatar still mediating — Gulf News, Al Jazeera
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:Philippine_Senate_Session_Hall.jpg · public domain (Philippine News Agency, photo by Avito Dalan, May 29, 2025) · credit used: Senate session hall, Pasay City, 2025. Photo: Philippine News Agency.
+https://commons.wikimedia.org/wiki/File:Oil_tanks,_Fujairah_Port.jpg · CC BY-SA 4.0 · credit used: Oil tanks at Fujairah Port, United Arab Emirates, 2019. Photo: Jpbowen, CC BY-SA 4.0. (Downloaded as the 1920px Commons thumbnail because the original returned HTTP 429; the image is already 4:3, resized to 1440×1080.)
 
 ## Check this
-- The abstention was Alan Peter Cayetano, who voted "for a mistrial"; the court recorded it as an abstention. One Manila Bulletin subhead gave the tally as 15-1-4; its text and all other outlets say 15-4-1.
-- The defence argues two-thirds of all 24 senators (16) was needed and says its 15-day window for reconsideration has not started (Latin Times only, left out of the brief). A legal challenge may follow.
-- Marcos said he would name a vice-presidential nominee "in the coming days"; the name may come today.
-- Left out because only one source read in full: "first elected official convicted by a Senate impeachment court" (GMA News), the Supreme Court's 9-5 ruling on the threshold (Latin Times).
-- Wikimedia returned repeated HTTP 429 and "search too busy" errors; the photo was downloaded as the 1920 px thumbnail from upload.wikimedia.org after retries.
+- The attack dates straddle Dec 16 (Basra, Fujairah) and Dec 17 (Hormuz); the brief says "in 24 hours" and "on Thursday" for when sources told Reuters, as the wire did.
+- A Saudi-linked tanker (Lilac) was hit off Djibouti; reports conflict on whether it sank and whether four or seven crew are missing, so it was left out.
+- Iran’s mine claims remain unverified; US Central Command called an earlier claim false.
 
 ## Run
-- Gates: 21/21 passed (Hugo build gates skipped in this repo, as expected)
-- Pushed: 05:13 UTC · Verified live: 05:13 UTC · Hub: 204
+- Gates: 21/21 passed
+- Pushed: 05:07 UTC · Verified live: 05:08 UTC · Hub: 204
