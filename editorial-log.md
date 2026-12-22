@@ -1,50 +1,48 @@
-# Editorial log — Monday, December 21, 2026
+# Editorial log — Tuesday, December 22, 2026
 
-**Status:** Published No. 052  
-**Live:** https://euleridentity.com/news/2026-12-21  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-21` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 053  
+**Live:** https://euleridentity.com/news/2026-12-22  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-22` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **Barisan Nasional quits Anwar’s unity government, all its ministers to resign, demands dissolution** | Malaysia coalition crisis · Politics and law | High (Malaysia’s government, markets) | Medium to high | Long (possible early election, loss of two-thirds majority) | Yes: announced Dec 21 |
-| US intelligence links the Dec 12 Prva Iskra blasts in Serbia to Russia’s GRU | Serbia explosives factory blast · Crime and security | High (European security, Russian sabotage campaign) | High | Long | Yes: NYT report Dec 19, but a preliminary assessment Serbia has not confirmed |
-| Hezbollah supporters rally in Beirut as the standoff with the Lebanese state continues | Lebanon–Hezbollah standoff · Conflict and diplomacy | Medium | Medium | Medium | Yes: Dec 20 rally, few confirmed details |
-| India and Pakistan summon each other’s diplomats after border gunfire | India–Pakistan tensions · Conflict and diplomacy | High | Low so far | Short to medium | Yes: Dec 20 |
-| Marcos nominates Senator Vicente Sotto III as vice president after Sara Duterte’s removal | Sara Duterte impeachment · Politics and law | Medium | Low to medium | Medium | Yes: Dec 21 |
-| Major US holiday storm forecast as millions travel for Christmas | US holiday storm · Climate and disasters | High (US) | Low to medium | Short | Forecast only |
-| Flooding hampers search for missing miners after an eastern India coal mine explosion | India coal mine blast · Climate and disasters | Low | High for those affected | Short | Ninth day of search, no new figures confirmed |
+| **House passes AI chip export control package 331-0 after unanimous Senate vote, sends it to Trump** | AI chip export controls · Technology | High (global chip industry, US–China tech race) | Medium to high | Long (would write chip limits into law) | Yes: House vote Dec 21 |
+| Ukraine strikes the Kerch Bridge again, halting rail traffic to Crimea | Russia–Ukraine war · Conflict and diplomacy | High | Medium to high | Medium | Yes: strike Dec 18–20, but damage unverified and Russia says suburban trains resumed |
+| US approves possible $12 billion missile-warning and satellite sale to Saudi Arabia | Iran war · Conflict and diplomacy | Medium | Low to medium | Long | Yes: announced Dec 21–22, but only an approval, not a contract |
+| Anwar reshuffles cabinet after Barisan Nasional exit, ringgit at one-year low | Malaysia coalition crisis · Politics and law | High (Malaysia) | Medium | Long | Yes: Dec 21–22 |
+| Seven killed as Hasina supporters clash with Bangladeshi security forces | Bangladesh political unrest · Crime and security | Medium | High for those affected | Medium | Dec 19, no newer confirmed figures |
+| WHO chief urges a pause in fighting in Congo to contain Ebola | Congo Ebola outbreak · Health | High (regional) | High | Long | Appeal only, no new figures confirmed |
+| Chile protesters march on Anglo American over Los Bronces mine spills | Los Bronces mine spill · Climate and disasters | Low to medium | Medium | Medium | Yes: Dec 21 |
 
-Last seven briefs: 2026-12-14: Gansu earthquake · Climate and disasters; 2026-12-15: G20 Miami summit · Conflict and diplomacy; 2026-12-16: Sudan civil war · Conflict and diplomacy; 2026-12-17: Congo Ebola outbreak · Health; 2026-12-18: Sara Duterte impeachment · Politics and law; 2026-12-19: Iran war · Conflict and diplomacy; 2026-12-20: Somali refugee deportations · Politics and law. Variety rules: in the counting window (Dec 15–20 plus today), Conflict and diplomacy has three briefs (Dec 15, 16, 19) and is at its limit. Politics and law has two (Dec 18, 20), so today’s brief is its third and last allowed this week. No storyline is at its limit. "Iran war" and "Somali refugee deportations" ran in the last two days. The Serbia storyline last ran Dec 13, outside the window.
+Last seven briefs: 2026-12-15: G20 Miami summit · Conflict and diplomacy; 2026-12-16: Sudan civil war · Conflict and diplomacy; 2026-12-17: Congo Ebola outbreak · Health; 2026-12-18: Sara Duterte impeachment · Politics and law; 2026-12-19: Iran war · Conflict and diplomacy; 2026-12-20: Somali refugee deportations · Politics and law; 2026-12-21: Malaysia coalition crisis · Politics and law. Variety rules: in the counting window (Dec 16–21 plus today), Politics and law has three briefs (Dec 18, 20, 21) and is at its limit, and "Malaysia coalition crisis" ran yesterday, so the Malaysia follow-up was blocked twice over. Conflict and diplomacy has two (Dec 16, 19), so one more was allowed. No storyline is at its two-brief limit. Technology has not been used in the window.
 
 ## Why this story
-The Barisan Nasional walkout is a concrete decision made today that breaks up the coalition governing Malaysia since 2022, strips Anwar of his two-thirds majority and raises the chance of an early election. The Serbia GRU attribution was close in impact, but it rests on a preliminary US assessment reported by the New York Times through unnamed officials, Serbia says it has not confirmed it, and death tolls conflict (14 or 16). The two Conflict and diplomacy candidates were blocked by the topic-area limit and were lower in impact anyway. The Duterte succession is a smaller follow-up on a storyline already covered this week.
+Congress passed binding AI chip export limits with no votes against, and the bill now sits with Trump. It would affect Nvidia, chipmakers and toolmakers worldwide and the US–China technology contest for years. The Kerch Bridge strike was close, but the extent of the damage is unverified (AFP could not confirm it) and Russia says some rail service resumed. The Malaysia follow-up was blocked by the topic-area limit and the no-consecutive-days rule.
 
 ## Sources for key facts
-- BN and UMNO withdraw support for the unity government and say they have lost confidence in Anwar; all BN ministers and deputy ministers to resign — Reuters (hosted on Yahoo News), Gulf News (AFP), AsiaOne, CNA (via ua.news), Dimsum Daily
-- Announced Monday Dec 21 by BN chairman and UMNO president Ahmad Zahid Hamidi, who is deputy prime minister — Reuters (Yahoo), AsiaOne, Gulf News (AFP), Dimsum Daily, GSM Global News
-- BN holds 30 of 222 seats — Dimsum Daily, CNA (via ua.news), GSM Global News; Gulf News (AFP) gives 30 MPs
-- Demand for immediate dissolution and a fresh mandate — Reuters (Yahoo), AsiaOne, GSM Global News, Dimsum Daily
-- Zahid’s claim that Anwar phoned a senior UMNO leader about replacing him as deputy PM, swearing-in planned Dec 22 (Tuesday) — AsiaOne, Gulf News (AFP), CNA (via ua.news); Reuters: "as early as Tuesday"
-- Quote "highly irresponsible" and breach of the Nov 2022 BN–PH agreement — AsiaOne, GSM Global News (Dimsum: "extremely irresponsible"; CNA: "irresponsible"); agreement breach also Gulf News (AFP)
-- Claim not independently confirmed — Gulf News (AFP), GSM Global News
-- UMNO said days earlier it had no plans to withdraw — Reuters (Yahoo), Gulf News (AFP), CNA (via ua.news)
-- Anwar said Thursday a backdoor bid had failed — Reuters (Yahoo), Gulf News (AFP), Dimsum Daily, GSM Global News
-- Anwar says Sabah and Sarawak support keeps his majority — Gulf News (AFP), MalaysiaNow
-- Slim majority, 13 opposition and independent lawmakers backing him under an agreement — Reuters (Yahoo), Gulf News (AFP), CNA (via ua.news), Dimsum Daily
-- Loss of two-thirds majority for constitutional amendments — Reuters (Yahoo), Dimsum Daily
-- Next election due by February 2028 — Reuters (Yahoo), Gulf News (AFP), CNA (via ua.news), Dimsum Daily
-- Left out (only one source read in full): ringgit at 4.194 per dollar (Reuters only), government total of 126 MPs (AFP only; NST reportedly gives 119), proposed two-term limit for PM (Reuters only)
+- House passed the Export Controls Modernization Act 331-0 on Monday Dec 21 — Reuters (hosted on CP24), CBS News (AP), CNBC, ABC News
+- Senate passed it unanimously early Sunday Dec 20 in an overnight session — CBS News (AP), Reuters (CP24), CNBC, ABC News
+- Bill goes to Trump; White House did not say whether he will sign — Reuters (CP24), ABC News
+- Package combines the AI Overwatch Act, Chip Security Act and MATCH Act — Reuters (CP24), CBS News (AP), CNBC, ABC News
+- Gives Congress power to review and block licenses for advanced chip exports to China and other adversaries — CNBC, Reuters (CP24); ABC News on the 15-day notice to Congress
+- Requires tracking of exported chips to stop smuggling — Reuters (CP24), CBS News (AP), CNBC, ABC News
+- Pushes allies to keep chipmaking equipment away from China — Reuters (CP24), CBS News (AP), CNBC (blocks equipment sales to adversary companies)
+- Measures were first attached to the annual defense bill (NDAA), which broke down — CNBC, CBS News (AP), Reuters (CP24), ABC News
+- Jensen Huang’s affair with Alice Huang, a former executive at Singapore-based Megaspeed suspected of diverting Nvidia chips to China — Reuters (CP24), CNBC, CBS News (AP)
+- Senators pressed Lutnick last week on enforcement of chip export limits — CNBC, CBS News (AP), ABC News, Reuters (CP24)
+- Kennedy quote “they’ve got to be enforced” — CBS News (AP), ABC News
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Bangunan_Parlimen_Malaysia-04.jpg · CC BY-SA 3.0 · credit used: Parliament of Malaysia, Kuala Lumpur, 2014. Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0. (Downloaded as the 1920px Commons thumbnail because the original returned HTTP 429 repeatedly; cropped to 4:3 at 1440×1080.)
+https://commons.wikimedia.org/wiki/File:Capitol_Washington_October_2016-3.jpg · CC BY-SA 4.0 · credit used: United States Capitol, Washington, 2016. Photo: Alvesgaspar, CC BY-SA 4.0.
 
 ## Check this
-- Anwar may respond today. The Vibes carried Anwar quotes saying "the question of a majority never arose", but the article did not make clear whether he said this before or after the walkout, so they were left out.
-- GPS (23 MPs, per analysts) holds the balance. Any shift in GPS or GRS support would change the story.
-- Barisan’s seat count is given as 30 in four outlets; government totals differ between reports (119 vs 126), so no total was published.
+- Trump’s decision to sign or veto is pending, and ABC reported he had said the White House was "studying" the controls. If he acts today the brief will be out of date.
+- China’s reaction was left out: Reuters quoted the foreign ministry urging the US not to "politicize and weaponize trade issues", but no second source was read in full.
+- Warren’s quote differs between outlets ("critical step forward" in CBS/AP, "good step forward" in ABC), so it was left out.
+- Wikimedia rate-limited the API and original-file downloads (HTTP 429) for several minutes. The photo was taken from Commons’ 1920px rendition of the file, then cropped to 4:3.
 
 ## Run
-- Gates: 21/21 passed (Hugo build gates skipped in this repo, as expected)
-- Pushed: 05:13 UTC · Verified live: 05:14 UTC · Hub: 204
+- Gates: 21/21 passed
+- Pushed: 05:16:52 UTC · Verified live: 05:17:41 UTC · Hub: 204
