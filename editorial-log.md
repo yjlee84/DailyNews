@@ -1,53 +1,50 @@
-# Editorial log — Thursday, December 24, 2026
+# Editorial log — Friday, December 25, 2026
 
-**Status:** Published No. 055  
-**Live:** https://euleridentity.com/news/2026-12-24  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-24` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 056  
+**Live:** https://euleridentity.com/news/2026-12-25  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-25` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **First of three US-brokered 48-hour holiday truces takes effect in Ukraine after a Russian barrage kills 12–20** | Russia–Ukraine war · Conflict and diplomacy | Very high (tens of millions in Ukraine and Russia, European security, energy) | High (deaths, Red Cross office hit, mass power cuts; pause in fighting) | Long (two more truces planned; tests US-led talks) | Yes: truce took effect 2101 GMT Dec 23 |
-| Record El Niño floods and landslides across South America; Paraguay declares a 120-day nationwide “climate catastrophe” | South American El Niño floods · Climate and disasters | High (Paraguay, Peru, Bolivia, southern Brazil) | High (Puno landslide at least 54 dead, Paraguay at least 25, about 70,000 displaced in Asunción) | Medium to long (El Niño season) | Yes: decree Dec 23. Read in full only in Al Jazeera (with Reuters), Paraguay leader’s name conflicts across sources |
-| Trump says no immediate US strike on Iran after meeting Israel’s new prime minister | Iran war · Conflict and diplomacy | High | Medium | Long | Statement only, no decision |
-| Kenya declared free of Bundibugyo Ebola; DRC outbreak continues | Congo Ebola outbreak · Health | Medium | Medium (good news for Kenya) | Medium | Yes, Dec 23, but no new turn in the DRC |
-| US third-quarter growth revised up sharply | US economy · Economy and markets | High | Low | Short | Yes, data release Dec 23 |
-| France brings its presidential election forward a week, to April 11 | French presidential election · Politics and law | Medium | Low | Medium | Yes, Dec 23 |
-| South Korean students rally against the impeachment of the Supreme Court chief justice | South Korea judicial impeachment · Politics and law | Medium | Medium | Medium | Protests, one aggregator only |
+| **Suicide bomber kills at least 27 at a funeral in Khyber district, a day after Pakistani airstrikes in Afghanistan** | Pakistani Taliban insurgency · Crime and security | High (northwest Pakistan, Pakistan–Afghanistan relations) | High (at least 27 dead, 20 to 52 wounded) | Medium to long (cross-border strikes by both sides) | Yes: attack Thursday Dec 24 |
+| China launches its second “special law enforcement” operation east of Taiwan; Taiwan tells ships to ignore it | China–Taiwan maritime pressure (new) · Conflict and diplomacy | Very high (major shipping lanes, Japan, Philippines) | Low so far (no reported interference with ships) | Long | Yes: began Dec 23 |
+| UN appoints Catherine Pollard as caretaker secretary-general after the Security Council deadlocks | UN leadership (new) · Politics and law | Global | Low | Medium (Jan 1 to Feb 28) | Approved Dec 22–23, not in the last 24 hours |
+| Qatar accuses Iran of attacking another LNG tanker; Trump says no immediate strike on Iran | Iran war · Conflict and diplomacy | High | Medium | Long | Partly: accusations and statements |
+| First holiday truce in Ukraine largely holds, with mutual accusations of violations | Russia–Ukraine war · Conflict and diplomacy | Very high | Medium | Long | Yes, but no major new event |
+| US third-quarter growth estimate at 4.3% annualized | US economy · Economy and markets | High | Low | Short | Data released Dec 23 |
+| El Niño floods in Ecuador, death toll 19 | Record El Niño · Climate and disasters | Medium | Medium | Medium | No new figure found for Dec 24 |
 
-Last seven briefs: 2026-12-17: Congo Ebola outbreak · Health; 2026-12-18: Sara Duterte impeachment · Politics and law; 2026-12-19: Iran war · Conflict and diplomacy; 2026-12-20: Somali refugee deportations · Politics and law; 2026-12-21: Malaysia coalition crisis · Politics and law; 2026-12-22: AI chip export controls · Technology; 2026-12-23: South Sudan famine · Health. Variety rules: in the counting window (Dec 18–23 plus today), Politics and law has three briefs and is at its limit, which rules out the France and South Korea items. “South Sudan famine” ran yesterday and cannot run today. No storyline is at its two-brief limit. Conflict and diplomacy had one brief (Dec 19), so today makes two. “Russia–Ukraine war” has not run in the past seven days.
+Last seven briefs: 2026-12-18: Sara Duterte impeachment · Politics and law; 2026-12-19: Iran war · Conflict and diplomacy; 2026-12-20: Somali refugee deportations · Politics and law; 2026-12-21: Malaysia coalition crisis · Politics and law; 2026-12-22: AI chip export controls · Technology; 2026-12-23: South Sudan famine · Health; 2026-12-24: Russia–Ukraine war · Conflict and diplomacy. Variety rules: in the counting window (Dec 19–24 plus today), Conflict and diplomacy has two briefs and Politics and law two, so neither is at its limit. “Russia–Ukraine war” ran yesterday and cannot run today without a major new event, and the truce holding is not one. No storyline is at its two-brief limit. Crime and security has no brief in the window.
 
 ## Why this story
-The first agreed holiday truce, one of three, is a rare joint commitment by Moscow and Kyiv in a war nearing its fifth year, and it began hours after a barrage of more than 80 missiles and 200 drones that killed civilians and hit the Red Cross in Kyiv. The El Niño floods in South America were the closest rival and a new topic area, but the death tolls are spread across several countries and could be read in full in only one article today. No higher-ranked candidate was blocked by a variety rule.
+The funeral bombing is the deadliest event of the day and comes within 24 hours of Pakistani airstrikes in Afghanistan and an Afghan claim of retaliatory strikes, which raises the stakes beyond a single attack. China’s maritime operation near Taiwan has larger potential reach, but no ship interference had been reported and its scope could not be confirmed independently. No higher-ranked candidate was blocked by a variety rule.
 
 ## Sources for key facts
-- 48-hour truce took effect at 2101 GMT (23:01 Kyiv) on Wednesday Dec 23 — Reuters (hosted on Yahoo News), France 24 (AFP), Yahoo News UK (DW)
-- First of three US-brokered truces, others for New Year’s and Orthodox Christmas — Reuters (Yahoo News), Kyiv Independent, Yahoo News UK (DW), Fox News
-- Zelensky: more than 80 missiles and more than 200 drones — Reuters (Yahoo News), France 24 (AFP)
-- At least 12 killed nationwide, six in Kyiv (AFP count) vs at least 20 (Reuters); both stated in the brief — France 24 (AFP), Reuters (Yahoo News); DW cites Sky News for at least 20
-- Six killed in Kyiv — France 24 (AFP), Reuters (Klitschko). Kyiv Independent reports at least seven
-- Strikes hit energy, water and transport facilities — Kyiv Independent (Zelensky), Reuters (Ukrainian officials)
-- Drone set fire to the ICRC Kyiv headquarters, one staff member injured — Yahoo News UK (DW), France 24 (AFP), Reuters (Yahoo News), Kyiv Independent (ICRC statement)
-- Building used by Canadian diplomats damaged — Yahoo News UK (DW), France 24 (AFP)
-- Hundreds of thousands of families lost power in freezing weather — France 24 (AFP); DW gives more than 330,000 Kyiv residents
-- Peskov: Russia will observe the truce if Ukraine does — Reuters (Yahoo News), France 24 (AFP)
-- Zelensky quote “respond in kind if there are any violations by Russia” — Yahoo News UK (DW), France 24 (AFP)
-- Trump quote “fully honor their commitments” — Reuters (Yahoo News), France 24 (AFP), Yahoo News UK (DW)
-- Earlier short ceasefires brought mutual accusations of violations — Reuters (Yahoo News), Fox News
-- Zelensky willing to extend beyond January 8 — Reuters (Yahoo News), Yahoo News UK (DW)
-- US-led talks have not produced a permanent settlement — France 24 (AFP), Fox News (Kushner)
+- Suicide bomber with an explosive vest among mourners at a funeral, Thursday — The Irish News (AP), UPI, ABC News (AP and Reuters)
+- At least 27 killed — The Irish News (AP), UPI, ABC News (AP and Reuters)
+- Wounded: about 20 (The Irish News (AP), ABC News) vs 52 (UPI). Brief gives the range
+- Qambar Khel village near Bara, Khyber district, near the Afghan border — The Irish News (AP), UPI; ABC News gives Khyber district
+- Toll could rise, several wounded critical — The Irish News (AP, emergency services spokesman Bilal Faizi), ABC News
+- Emergency declared at health facilities, medical staff recalled — The Irish News (AP), UPI, ABC News
+- No immediate claim of responsibility — The Irish News (AP), UPI, ABC News
+- Police blamed the TTP and other militant groups — The Irish News (AP, “Khawarij”), UPI, ABC News
+- Pakistani airstrikes in Afghanistan the day before; Pakistan says 19 militants killed; Kabul says civilians died — UPI (Kabul: 13 civilians), ABC News (Kabul and the UN: civilians including women and children)
+- Afghanistan claimed strikes inside Pakistan; Pakistan rejected the claim — UPI, ABC News
+- Zardari quote “an act of extreme cowardice and inhumanity” — The Irish News (AP), ABC News. UPI translates it as “cowardly and inhuman”
+- Sharif ordered immediate care for the wounded and called the attackers enemies of humanity — The Irish News (AP), UPI, ABC News
+- Rising militant violence blamed largely on the TTP, which is allied with the Afghan Taliban; Islamabad accuses Kabul of sheltering it, Kabul denies — The Irish News (AP), ABC News, UPI
+- Left out (one source only): TTP denied involvement and condemned the attack (ABC News, Reuters); information minister Tarar said the attackers operated from Afghanistan (AP); funeral was for a man killed by gunmen the day before (AP eyewitness)
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:Destructions_in_Kyiv_after_Russian_attack,_2026-12-02_(30).jpg · CC BY 4.0 · credit used: Kyiv, December 2, 2026. Photo: State Emergency Service of Ukraine, CC BY 4.0. Cropped from the left to remove the agency’s watermark logo. The photo shows the Dec 2 strike, not Dec 23, and the caption dates it.
+https://commons.wikimedia.org/wiki/File:Khyber_Agency.jpg · CC BY-SA 4.0 · credit used: Khyber District, Pakistan, 2018. Photo: Abuzar Ibnu Syed, CC BY-SA 4.0. A general view of a village in Khyber District, not the site of the attack. The Commons search backend was overloaded (HTTP 429 and “search too busy”), so the photo was found through a category listing on the same Commons API.
 
 ## Check this
-- Death toll conflict: AFP at least 12, Reuters at least 20, Kyiv Independent at least 7 in Kyiv vs 6 from AFP and Klitschko. Totals may rise today.
-- End of the truce: France 24 says end of Friday Dec 25, Kyiv Independent lists Dec 24–25, Trump said “through December 26th”. The brief gives only the start and the 48-hour length.
-- Ukraine’s foreign minister said no ICRC staff were hurt, but the ICRC itself reported one injured staff member. The brief follows the ICRC.
-- No reports yet on whether the truce held overnight.
-- Wikimedia search API was overloaded (429 and “search too busy”), so the photo was found through a Commons category page and its licence read from the API by file title.
+- The death toll may rise. Early reports gave 14 and 19 before officials settled on 27.
+- Wounded counts conflict (about 20 vs 52). The brief gives the range.
+- Watch for a claim of responsibility. Reuters reports the TTP denied involvement, which was not confirmed by a second source and is not in the brief.
 
 ## Run
-- Gates: 21/21 passed (build gates skipped, no Hugo site in this repo)
-- Pushed: 05:19 UTC · Verified live: 05:20 UTC · Hub: 204
+- Gates: 21/21 passed (Hugo build gates skipped, no Hugo site in this repo)
+- Pushed: 05:17 UTC · Verified live: 05:17:52 UTC · Hub: 204
