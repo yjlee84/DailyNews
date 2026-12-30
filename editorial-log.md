@@ -1,55 +1,52 @@
-# Editorial log — Tuesday, December 29, 2026
+# Editorial log — Wednesday, December 30, 2026
 
-**Status:** Published No. 060  
-**Live:** https://euleridentity.com/news/2026-12-29  
-**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-29` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
+**Status:** Published No. 061  
+**Live:** https://euleridentity.com/news/2026-12-30  
+**Request indexing:** open https://search.google.com/search-console?resource_id=sc-domain%3Aeuleridentity.com , paste `https://euleridentity.com/news/2026-12-30` into the inspect bar at the top, press Enter, then click "Request indexing" (only needed if the automatic request failed)
 
 ## How today's candidates compare
 
 | Story | Storyline · topic area | Reach | Severity | Duration | Changed today? |
 |---|---|---|---|---|---|
-| **US jets strike a naval shipyard in Havana, Cuba cuts diplomatic ties** | US–Cuba military standoff · Conflict and diplomacy | Very high: Cuba, the US, the region, war powers at home | Very high: first US attack on Cuba since 1961, threat of more | Long | Yes: strike early Monday, Cuba breaks relations, UN Security Council emergency meeting Tuesday |
-| Gaza death toll reaches 75,000, health ministry says | Gaza war · Conflict and diplomacy | High | Very high | Long | New figure Monday, but a running count rather than a new event |
-| Sudan–Ethiopia border fighting, thousands flee Gallabat | Sudan war · Conflict and diplomacy | Medium to high: risk of a regional war | High | Long | Fighting since Dec 25, still going; Ethiopia denies involvement |
-| Putin accepts “responsibility” for Russian missile that entered Finland | Russia–Ukraine war · Conflict and diplomacy | High: NATO territory | Medium | Medium | Putin statement Monday (headline only, not checked) |
-| Winter storm kills at least three on the US East Coast | US winter storm · Climate and disasters | Medium | Medium | Short | Yes, Monday to Tuesday (headline only) |
-| Sheikh Hasina denied entry to Bangladesh | Bangladesh politics · Politics and law | Medium | Medium | Medium | Yes, Monday (headline only) |
-| Gunmen kill at least 21 in northwest Nigeria before an election rally | Nigeria insecurity · Crime and security | Medium | High for those affected | Medium | Yes, Monday (headline only) |
+| **Tamil Nadu declares drought in all 38 districts** | Tamil Nadu drought · Climate and disasters | Very high: a whole Indian state of tens of millions, including Chennai | High: crops, farm jobs, drinking water | Long: no main rains until next October | Yes: statewide declaration and 6,000 crore rupee package on Tuesday |
+| US–Cuba fallout: Security Council clash, Trump vows to “free” Cuba | US–Cuba military standoff · Conflict and diplomacy | Very high | High | Long | Reactions and UN debate, no new strike (headlines read, not checked) |
+| Russian missiles hit Kyiv hours before the New Year truce | Russia–Ukraine war · Conflict and diplomacy | High | Medium so far: no casualties reported by France 24 (AFP) | Long | Yes, early Wednesday |
+| Houthis claim strikes on Saudi energy sites, tell Saudi Red Sea ports to evacuate | Iran war and Gulf shipping · Conflict and diplomacy | High through oil | Medium: oil barely moved, Saudi did not confirm | Medium | Yes, Tuesday night, but Houthi attacks on Saudi Arabia have been near daily since August |
+| Trump plans to ban remittances from the US to Somalia | Somalia remittance ban · Politics and law | High for Somalia (remittances near a quarter of GDP, per search summary) | High if enacted | Long | No: announced Dec 27, no order published yet |
+| Record snowfall and avalanches in Jammu and Kashmir | Kashmir snowstorm · Climate and disasters | Medium | Medium (tolls 10 to 23, sources differ) | Short | Partly |
+| Congo Ebola outbreak passes 14,000 cases | Congo Ebola outbreak · Health | High | Very high | Long | New running count only (search summary, not checked) |
 
-Last seven briefs: Dec 22: AI chip export controls · Technology; Dec 23: South Sudan famine · Health; Dec 24: Russia–Ukraine war · Conflict and diplomacy; Dec 25: Pakistani Taliban insurgency · Crime and security; Dec 26: Kinshasa floods · Climate and disasters; Dec 27: Congo Ebola outbreak · Health; Dec 28: US–Cuba military standoff · Conflict and diplomacy. Variety rules: US–Cuba military standoff ran yesterday, so a second consecutive brief needs a major new event. The US air strike on Havana is that event: an attack that changes the situation, not a reaction. The storyline is now at its limit (two in seven days). Conflict and diplomacy reaches its limit of three with today’s brief (Dec 24, Dec 28, Dec 29). Health has two of three.
+Last seven briefs: Dec 23: South Sudan famine · Health; Dec 24: Russia–Ukraine war · Conflict and diplomacy; Dec 25: Pakistani Taliban insurgency · Crime and security; Dec 26: Kinshasa floods · Climate and disasters; Dec 27: Congo Ebola outbreak · Health; Dec 28: US–Cuba military standoff · Conflict and diplomacy; Dec 29: US–Cuba military standoff · Conflict and diplomacy. Variety rules: US–Cuba military standoff is at its limit (two in seven days, and it ran yesterday), with no major new event overnight. Conflict and diplomacy is at its limit of three (Dec 24, 28, 29). Health has two of three. Climate and disasters goes to two of three with today’s brief.
 
 ## Why this story
-The first US military attack on Cuba since the Bay of Pigs is the clear top story on reach, severity and duration, and it was followed within hours by Cuba breaking off diplomatic relations and a UN Security Council emergency session. The consecutive-day rule is lifted because the strike is a major new event. Every other candidate is far lower in impact, and most also sit in Conflict and diplomacy.
+Cuba is blocked by the storyline limit and no new strike happened. The Kyiv and Houthi stories are blocked by the Conflict and diplomacy limit, and neither was clearly bigger: no casualties had been reported in Kyiv, and the Houthi claims were unconfirmed and part of a months-long pattern that oil markets shrugged off. A statewide drought declaration covering every district of Tamil Nadu, with a new relief package, is the highest-impact candidate outside those limits and something concrete moved on Tuesday.
 
 ## Sources for key facts
-- US F-35s struck a naval shipyard in Havana early Monday — PBS NewsHour (AP), ABC News; Al Jazeera and France 24 also confirm the shipyard target
-- First US military action against Cuba since the 1961 Bay of Pigs invasion — PBS NewsHour (AP), ABC News
-- Trump said the target was a drone and missile program — PBS NewsHour (AP), ABC News, Al Jazeera
-- Trump quote “This was a precision strike, and our military objective has been accomplished” at Mar-a-Lago — Al Jazeera (full quote); France 24 (AFP/Reuters, “has been accomplished”); ABC News confirms the Mar-a-Lago press conference
-- Díaz-Canel: one person injured, infrastructure damaged — PBS NewsHour (AP), Al Jazeera, ABC News (injury)
-- Cuba did not fire back — PBS NewsHour (AP), ABC News, France 24 (Pentagon statement)
-- Cuba severed diplomatic ties with the US — PBS NewsHour (AP), Al Jazeera
-- No public evidence of an imminent threat — Al Jazeera, ABC News, PBS NewsHour (AP)
-- Images of small drones judged unsophisticated by experts — PBS NewsHour (AP, European weapons experts), France 24
-- Trump: “We’re not finished” — PBS NewsHour (AP), Al Jazeera
-- Díaz-Canel: Cuba would “respond forcefully” — PBS NewsHour (AP), Al Jazeera
-- Havana denies having offensive weapons — PBS NewsHour (AP), Al Jazeera
-- Schumer: Congress not consulted — PBS NewsHour (AP), ABC News
-- Jeffries: House could act to stop the military action — ABC News; France 24 (says House Democrats will move a war powers resolution)
-- Brazil, Mexico and Canada urged no further strikes — France 24, Al Jazeera
-- UN Security Council emergency meeting Tuesday 15:00 GMT, requested by Russia and China — France 24, Yahoo News (dpa, citing TASS)
-- US sanctions and oil blockade of Cuba — PBS NewsHour (AP), Al Jazeera
-- US war with Iran ongoing — Al Jazeera, PBS NewsHour (AP)
+- All 38 districts declared drought-affected on Tuesday, 14 added to 24 already listed — DT Next, ETV Bharat, National Herald
+- Added districts include Chennai, Coimbatore, Tiruchirappalli — DT Next, ETV Bharat
+- Cause is the failed northeast monsoon — DT Next, ETV Bharat, National Herald
+- Chief Minister C. Joseph Vijay ordered 6,000 crore rupees, half for crop relief, drinking water and fodder, half for rural jobs such as desilting canals, ponds and lakes — DT Next, ETV Bharat, National Herald
+- Short-term farm loans can be converted to medium-term — DT Next, ETV Bharat, National Herald
+- Departments have 10 days to submit fund needs — DT Next, ETV Bharat, National Herald
+- Rainfall about 310 mm, 29% below normal, October 1 to December 28 — National Herald, NationPress (Regional Meteorological Centre Chennai data)
+- Thanjavur more than 60% short (NH “exceeded 60%”, NationPress 66%) — National Herald, NationPress
+- Chengalpattu more than 60% short (63%, 64%, 62% as of Dec 19) — National Herald, NationPress, DT Next (Dec 20)
+- Northeast monsoon is October to December and the state’s main rainy season — National Herald, NationPress
+- Chennai’s six reservoirs under a third full (about 30% on Dec 24; 31.93% on Dec 19) — National Herald, DT Next (Dec 20)
+- Officials looking to Krishna water from Andhra Pradesh — The Hans India, DT Next (Dec 20)
+- Last statewide drought declaration in January 2017 after a worse monsoon — National Herald, Wikipedia (citing India Today/PTI and Skymet)
+- No wire agency credited on any of the main articles.
 
 ## Photo
-https://commons.wikimedia.org/wiki/File:Cranes_in_Havana_Bay_(42205125872).jpg · CC BY 2.0 (read from the file’s license template, Flickr review passed) · credit used: Havana Bay, 2018. Photo: kuhnmi, CC BY 2.0. Shows cranes and a docked naval ship in Havana Bay in 2018. It is not the site that was struck and not a photo of the damage. The Commons search API returned HTTP 429 after five retries, so the file was found through the Havana Harbor category page. The 1920px rendition was cropped to 4:3 and resized to 1440×1080.
+https://commons.wikimedia.org/wiki/File:Water_Level_of_Chembarambakkam_Lake_(16_March_2018).jpg · CC BY-SA 4.0 (own work, read from the file page) · credit used: Chembarambakkam Lake, Chennai, 2018. Photo: InformationForHumans, CC BY-SA 4.0. Shows low water in one of Chennai’s reservoirs in March 2018. It is not a 2026 photo. The Commons API and full-size downloads returned HTTP 429 after five retries, so the file was found through the Chembarambakkam Lake category page and the 1920×1440 rendition (already 4:3) was resized to 1440×1080.
 
 ## Check this
-- Strike time differs by source: France 24 says Trump ordered the final strike at 1:25 a.m. ET (06:25 GMT), Al Jazeera says planes struck at about 2:57 a.m. local (06:57 GMT). The brief says only “early on Monday”.
-- Left out as single-sourced or disputed: Trump’s “32 precision-guided bombs” (ABC only), “four warehouses” and “four warplanes” (Al Jazeera only), Trump’s “we may go all the way” (ABC, plus a search summary), Hegseth’s retaliation warning (ABC only), advance warning to Cuban leaders (ABC, one US official), Guterres’ words (two different quotes from different outlets), airline cancellation figures, and whether Cuba ordered US diplomats out or withdrew its own staff (sources differ).
-- Fast-moving: any Cuban retaliation, new US strike or Security Council outcome on Tuesday would overtake the brief.
-- Other candidates in the table marked “headline only” were not checked against articles.
+- Left out as single-sourced or conflicting: Mettur dam at 61.6 ft vs 106.6 ft a year ago, groundwater lower in 37 of 38 districts, Chennai alternate-day water supply, “first Chennai declaration in seven years”, the 2016 deficit (62% in National Herald, 82% in Wikipedia/Skymet), any dollar conversion, and crop-area figures.
+- The brief has no direct quote because no source quoted a named person.
+- Business Standard and Deccan Herald coverage could not be opened (HTTP 403).
+- Candidates marked “not checked” in the table were judged from headlines or search summaries only.
+- Git note: the checkout was on a detached HEAD, so the first `git push origin main` was rejected as non-fast-forward. The commit was then pushed with `git push origin HEAD:main` as a normal fast-forward. No force push.
 
 ## Run
 - Gates: 21/21 passed (Hugo build gates skipped in this repo, WARN only)
-- Pushed: 05:08:51 UTC · Verified live: 05:09:40 UTC · Hub: 204
+- Pushed: 05:11:46 UTC · Verified live: 05:12:35 UTC · Hub: 204
